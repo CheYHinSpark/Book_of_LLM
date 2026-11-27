@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="247" viewBox="0 0 760 247"><defs><marker id="02468a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#02468a"/></marker><marker id="697580" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#697580"/></marker><marker id="9c5719" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#9c5719"/></marker><marker id="28654f" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#28654f"/></marker><marker id="a64440" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#a64440"/></marker></defs><g font-family="Source Han Serif SC, SimSun, serif"><rect x="15" y="82" width="120" height="64" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="75.0" y="102.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">完整输入 X</text>
+<text x="75.0" y="125.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">宽度 d = 8</text>
+<rect x="210" y="15" width="180" height="65" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="300.0" y="25.5" font-size="16" fill="#202b33" text-anchor="middle" dominant-baseline="middle">头 1：Q/K/V</text>
+<text x="300.0" y="47.5" font-size="16" fill="#202b33" text-anchor="middle" dominant-baseline="middle">各自投影 8 → 4</text>
+<text x="300.0" y="69.5" font-size="16" fill="#202b33" text-anchor="middle" dominant-baseline="middle">独立注意力读取</text>
+<polyline points="135,114 170,114 170,47 210,47" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<rect x="435" y="22" width="95" height="50" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="482.5" y="35.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">输出 O1</text>
+<text x="482.5" y="58.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">4 维</text>
+<polyline points="390,47 435,47" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<polyline points="530,47 553,47 553,114 590,114" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<rect x="210" y="150" width="180" height="65" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="300.0" y="160.5" font-size="16" fill="#202b33" text-anchor="middle" dominant-baseline="middle">头 2：Q/K/V</text>
+<text x="300.0" y="182.5" font-size="16" fill="#202b33" text-anchor="middle" dominant-baseline="middle">各自投影 8 → 4</text>
+<text x="300.0" y="204.5" font-size="16" fill="#202b33" text-anchor="middle" dominant-baseline="middle">独立注意力读取</text>
+<polyline points="135,114 170,114 170,182 210,182" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<rect x="435" y="157" width="95" height="50" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="482.5" y="170.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">输出 O2</text>
+<text x="482.5" y="193.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">4 维</text>
+<polyline points="390,182 435,182" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<polyline points="530,182 553,182 553,114 590,114" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<rect x="590" y="82" width="155" height="64" rx="5" fill="#eef7f2" stroke="#28654f" stroke-width="1.2"/>
+<text x="667.5" y="102.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">拼接，再乘 WO</text>
+<text x="667.5" y="125.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">4 + 4 → 8 维</text>
+<text x="380" y="233.0" font-size="17" fill="#697580" text-anchor="middle" dominant-baseline="middle">两个头都读取完整输入；各自重新组合特征</text></g></svg>

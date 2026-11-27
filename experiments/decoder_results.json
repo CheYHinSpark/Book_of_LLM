@@ -1,0 +1,123 @@
+{
+  "seed": 20261023,
+  "numpy_version": "2.1.3",
+  "width": 16,
+  "heads": 2,
+  "hidden": 32,
+  "layers": 1,
+  "vocab": 6,
+  "parameters": 2704,
+  "gradient_checks": 33,
+  "gradient_max_error": 3.598292774853462e-10,
+  "initial_loss": 2.017328037080198,
+  "final_loss": 0.0008715200586344136,
+  "trace": [
+    {
+      "step": 1,
+      "loss_before_update": 2.017328037080198,
+      "gradient_norm": 2.5925685462775445,
+      "learning_rate": 0.001
+    },
+    {
+      "step": 10,
+      "loss_before_update": 0.8707061219828768,
+      "gradient_norm": 1.135821776454148,
+      "learning_rate": 0.01
+    },
+    {
+      "step": 25,
+      "loss_before_update": 0.12776188687485507,
+      "gradient_norm": 0.2854517447850486,
+      "learning_rate": 0.01
+    },
+    {
+      "step": 50,
+      "loss_before_update": 0.009792346270886482,
+      "gradient_norm": 0.027543961185126715,
+      "learning_rate": 0.01
+    },
+    {
+      "step": 100,
+      "loss_before_update": 0.0027592207088916847,
+      "gradient_norm": 0.008343473961753093,
+      "learning_rate": 0.01
+    },
+    {
+      "step": 200,
+      "loss_before_update": 0.0008801269001187974,
+      "gradient_norm": 0.002879389818977176,
+      "learning_rate": 0.01
+    }
+  ],
+  "cache_max_error": 1.7763568394002505e-15,
+  "generated": "abcdefabcdef",
+  "training_sequences": [
+    [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      0,
+      1,
+      2
+    ],
+    [
+      1,
+      2,
+      3,
+      4,
+      5,
+      0,
+      1,
+      2,
+      3
+    ],
+    [
+      2,
+      3,
+      4,
+      5,
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    [
+      3,
+      4,
+      5,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    [
+      4,
+      5,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      0
+    ],
+    [
+      5,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      0,
+      1
+    ]
+  ],
+  "evaluation": "training sequences only; no generalization claim"
+}

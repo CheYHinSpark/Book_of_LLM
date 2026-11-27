@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="342" viewBox="0 0 760 342"><defs><marker id="02468a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#02468a"/></marker><marker id="697580" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#697580"/></marker><marker id="9c5719" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#9c5719"/></marker><marker id="28654f" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#28654f"/></marker><marker id="a64440" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#a64440"/></marker></defs><g font-family="Source Han Serif SC, SimSun, serif"><text x="380" y="25.0" font-size="21" fill="#202b33" text-anchor="middle" dominant-baseline="middle">掩码扩散：前向破坏与反向生成</text>
+<text x="130" y="67.0" font-size="19" fill="#202b33" text-anchor="middle" dominant-baseline="middle">干净数据／生成结果</text>
+<rect x="18" y="90" width="48" height="48" rx="5" fill="#eef7f2" stroke="#02468a" stroke-width="1.2"/>
+<text x="42.0" y="114.0" font-size="20" fill="#202b33" text-anchor="middle" dominant-baseline="middle">春</text>
+<rect x="73" y="90" width="48" height="48" rx="5" fill="#eef7f2" stroke="#02468a" stroke-width="1.2"/>
+<text x="97.0" y="114.0" font-size="20" fill="#202b33" text-anchor="middle" dominant-baseline="middle">风</text>
+<rect x="128" y="90" width="48" height="48" rx="5" fill="#eef7f2" stroke="#02468a" stroke-width="1.2"/>
+<text x="152.0" y="114.0" font-size="20" fill="#202b33" text-anchor="middle" dominant-baseline="middle">吹</text>
+<rect x="183" y="90" width="48" height="48" rx="5" fill="#eef7f2" stroke="#02468a" stroke-width="1.2"/>
+<text x="207.0" y="114.0" font-size="20" fill="#202b33" text-anchor="middle" dominant-baseline="middle">来</text>
+<polyline points="239,110 265,110" fill="none" stroke="#697580" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#697580)"/>
+<text x="380" y="67.0" font-size="19" fill="#202b33" text-anchor="middle" dominant-baseline="middle">增加掩码</text>
+<rect x="268" y="90" width="48" height="48" rx="5" fill="#eef7f2" stroke="#02468a" stroke-width="1.2"/>
+<text x="292.0" y="114.0" font-size="20" fill="#202b33" text-anchor="middle" dominant-baseline="middle">春</text>
+<rect x="323" y="90" width="48" height="48" rx="5" fill="#fff3e5" stroke="#02468a" stroke-width="1.2"/>
+<text x="347.0" y="114.0" font-size="20" fill="#202b33" text-anchor="middle" dominant-baseline="middle">M</text>
+<rect x="378" y="90" width="48" height="48" rx="5" fill="#eef7f2" stroke="#02468a" stroke-width="1.2"/>
+<text x="402.0" y="114.0" font-size="20" fill="#202b33" text-anchor="middle" dominant-baseline="middle">吹</text>
+<rect x="433" y="90" width="48" height="48" rx="5" fill="#fff3e5" stroke="#02468a" stroke-width="1.2"/>
+<text x="457.0" y="114.0" font-size="20" fill="#202b33" text-anchor="middle" dominant-baseline="middle">M</text>
+<polyline points="489,110 515,110" fill="none" stroke="#697580" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#697580)"/>
+<text x="630" y="67.0" font-size="19" fill="#202b33" text-anchor="middle" dominant-baseline="middle">全掩码</text>
+<rect x="518" y="90" width="48" height="48" rx="5" fill="#fff3e5" stroke="#02468a" stroke-width="1.2"/>
+<text x="542.0" y="114.0" font-size="20" fill="#202b33" text-anchor="middle" dominant-baseline="middle">M</text>
+<rect x="573" y="90" width="48" height="48" rx="5" fill="#fff3e5" stroke="#02468a" stroke-width="1.2"/>
+<text x="597.0" y="114.0" font-size="20" fill="#202b33" text-anchor="middle" dominant-baseline="middle">M</text>
+<rect x="628" y="90" width="48" height="48" rx="5" fill="#fff3e5" stroke="#02468a" stroke-width="1.2"/>
+<text x="652.0" y="114.0" font-size="20" fill="#202b33" text-anchor="middle" dominant-baseline="middle">M</text>
+<rect x="683" y="90" width="48" height="48" rx="5" fill="#fff3e5" stroke="#02468a" stroke-width="1.2"/>
+<text x="707.0" y="114.0" font-size="20" fill="#202b33" text-anchor="middle" dominant-baseline="middle">M</text>
+<polyline points="630,165 630,202 133,202 133,165" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<text x="380" y="233.0" font-size="19" fill="#02468a" text-anchor="middle" dominant-baseline="middle">去噪时间从 1 降到 0，每轮填入部分空位</text>
+<text x="380" y="271.0" font-size="18" fill="#697580" text-anchor="middle" dominant-baseline="middle">每轮内部允许双向读取当前可见内容</text>
+<text x="380" y="306.0" font-size="16" fill="#697580" text-anchor="middle" dominant-baseline="middle">M 为特殊掩码 token；示例轨迹不代表真实模型输出</text></g></svg>

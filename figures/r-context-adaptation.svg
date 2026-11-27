@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="302" viewBox="0 0 760 302"><defs><marker id="02468a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#02468a"/></marker><marker id="697580" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#697580"/></marker><marker id="9c5719" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#9c5719"/></marker><marker id="28654f" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#28654f"/></marker><marker id="a64440" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#a64440"/></marker></defs><g font-family="Source Han Serif SC, SimSun, serif"><text x="380" y="22.0" font-size="21" fill="#202b33" text-anchor="middle" dominant-baseline="middle">适应发生在哪里，状态保留到什么时候</text>
+<rect x="12" y="65" width="155" height="48" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="89.5" y="89.0" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">上下文学习</text>
+<rect x="245" y="65" width="250" height="48" rx="5" fill="#fff3e5" stroke="#02468a" stroke-width="1.2"/>
+<text x="370.0" y="89.0" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">示例 → 激活与 KV</text>
+<rect x="570" y="65" width="175" height="48" rx="5" fill="#eef7f2" stroke="#02468a" stroke-width="1.2"/>
+<text x="657.5" y="89.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">基础参数固定</text>
+<polyline points="167,89 245,89" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<polyline points="495,89 570,89" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<rect x="12" y="140" width="155" height="48" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="89.5" y="164.0" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">测试时训练</text>
+<rect x="245" y="140" width="250" height="48" rx="5" fill="#fff3e5" stroke="#02468a" stroke-width="1.2"/>
+<text x="370.0" y="164.0" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">可用反馈 → 更新 φ</text>
+<rect x="570" y="140" width="175" height="48" rx="5" fill="#eef7f2" stroke="#02468a" stroke-width="1.2"/>
+<text x="657.5" y="164.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">逐任务重置或持续</text>
+<polyline points="167,164 245,164" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<polyline points="495,164 570,164" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<rect x="12" y="215" width="155" height="48" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="89.5" y="239.0" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">持续学习</text>
+<rect x="245" y="215" width="250" height="48" rx="5" fill="#fff3e5" stroke="#02468a" stroke-width="1.2"/>
+<text x="370.0" y="239.0" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">任务流 → 保留更新</text>
+<rect x="570" y="215" width="175" height="48" rx="5" fill="#eef7f2" stroke="#02468a" stroke-width="1.2"/>
+<text x="657.5" y="239.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">检查旧能力与迁移</text>
+<polyline points="167,239 245,239" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<polyline points="495,239 570,239" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<text x="380" y="283.0" font-size="17" fill="#697580" text-anchor="middle" dominant-baseline="middle">外部记忆另存信息；需说明何时检索、何时失效</text></g></svg>

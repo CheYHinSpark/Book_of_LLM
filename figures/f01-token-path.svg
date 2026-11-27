@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="154" viewBox="0 0 760 154"><defs><marker id="02468a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#02468a"/></marker><marker id="697580" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#697580"/></marker><marker id="9c5719" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#9c5719"/></marker><marker id="28654f" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#28654f"/></marker><marker id="a64440" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#a64440"/></marker></defs><g font-family="Source Han Serif SC, SimSun, serif"><rect x="15" y="20" width="130" height="44" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="80.0" y="42.0" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">起始</text>
+<rect x="215" y="20" width="130" height="44" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="280.0" y="42.0" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">我</text>
+<rect x="415" y="20" width="130" height="44" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="480.0" y="42.0" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">我爱</text>
+<rect x="615" y="20" width="130" height="44" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="680.0" y="42.0" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">我爱猫</text>
+<polyline points="145,42 215,42" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<text x="180" y="10.0" font-size="17" fill="#02468a" text-anchor="middle" dominant-baseline="middle">0.4</text>
+<polyline points="80,64 80,99" fill="none" stroke="#697580" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#697580)"/>
+<rect x="25" y="100" width="110" height="33" rx="5" fill="#f2f4f6" stroke="#697580" stroke-width="1.2"/>
+<text x="80.0" y="116.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">其他续写</text>
+<text x="121" y="82.0" font-size="16" fill="#697580" text-anchor="middle" dominant-baseline="middle">0.6</text>
+<polyline points="345,42 415,42" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<text x="380" y="10.0" font-size="17" fill="#02468a" text-anchor="middle" dominant-baseline="middle">0.5</text>
+<polyline points="280,64 280,99" fill="none" stroke="#697580" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#697580)"/>
+<rect x="225" y="100" width="110" height="33" rx="5" fill="#f2f4f6" stroke="#697580" stroke-width="1.2"/>
+<text x="280.0" y="116.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">其他续写</text>
+<text x="321" y="82.0" font-size="16" fill="#697580" text-anchor="middle" dominant-baseline="middle">0.5</text>
+<polyline points="545,42 615,42" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<text x="580" y="10.0" font-size="17" fill="#02468a" text-anchor="middle" dominant-baseline="middle">0.2</text>
+<polyline points="480,64 480,99" fill="none" stroke="#697580" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#697580)"/>
+<rect x="425" y="100" width="110" height="33" rx="5" fill="#f2f4f6" stroke="#697580" stroke-width="1.2"/>
+<text x="480.0" y="116.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">其他续写</text>
+<text x="521" y="82.0" font-size="16" fill="#697580" text-anchor="middle" dominant-baseline="middle">0.8</text></g></svg>

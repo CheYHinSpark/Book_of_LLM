@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="262" viewBox="0 0 760 262"><defs><marker id="02468a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#02468a"/></marker><marker id="697580" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#697580"/></marker><marker id="9c5719" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#9c5719"/></marker><marker id="28654f" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#28654f"/></marker><marker id="a64440" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#a64440"/></marker></defs><g font-family="Source Han Serif SC, SimSun, serif"><text x="380" y="19.0" font-size="19" fill="#02468a" text-anchor="middle" dominant-baseline="middle">两次计算都使用同一组参数 θ(s-1)</text>
+<rect x="15" y="48" width="175" height="60" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="102.5" y="66.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">微批 1：16 个目标</text>
+<text x="102.5" y="89.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">前向，再反向</text>
+<rect x="255" y="53" width="160" height="50" rx="5" fill="#fff3e5" stroke="#9c5719" stroke-width="1.2"/>
+<text x="335.0" y="66.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">局部平均梯度 g1</text>
+<text x="335.0" y="89.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">乘 16/27</text>
+<polyline points="190,78 255,78" fill="none" stroke="#9c5719" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#9c5719)"/>
+<polyline points="415,78 445,78 445,129 475,129" fill="none" stroke="#9c5719" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#9c5719)"/>
+<rect x="15" y="151" width="175" height="60" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="102.5" y="169.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">微批 2：11 个目标</text>
+<text x="102.5" y="192.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">前向，再反向</text>
+<rect x="255" y="156" width="160" height="50" rx="5" fill="#fff3e5" stroke="#9c5719" stroke-width="1.2"/>
+<text x="335.0" y="169.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">局部平均梯度 g2</text>
+<text x="335.0" y="192.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">乘 11/27</text>
+<polyline points="190,181 255,181" fill="none" stroke="#9c5719" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#9c5719)"/>
+<polyline points="415,181 445,181 445,129 475,129" fill="none" stroke="#9c5719" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#9c5719)"/>
+<rect x="475" y="100" width="110" height="58" rx="5" fill="#fff3e5" stroke="#9c5719" stroke-width="1.2"/>
+<text x="530.0" y="117.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">加到一起</text>
+<text x="530.0" y="140.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">整批梯度 g</text>
+<polyline points="585,129 630,129" fill="none" stroke="#9c5719" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#9c5719)"/>
+<rect x="630" y="100" width="115" height="58" rx="5" fill="#eef7f2" stroke="#28654f" stroke-width="1.2"/>
+<text x="687.5" y="117.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">更新一次</text>
+<text x="687.5" y="140.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">θ(s)</text>
+<text x="380" y="236.0" font-size="17" fill="#697580" text-anchor="middle" dominant-baseline="middle">微批按顺序执行；激活可以释放，累计梯度继续保留</text></g></svg>

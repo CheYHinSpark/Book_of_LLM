@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="342" viewBox="0 0 760 342"><defs><marker id="02468a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#02468a"/></marker><marker id="697580" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#697580"/></marker><marker id="9c5719" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#9c5719"/></marker><marker id="28654f" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#28654f"/></marker><marker id="a64440" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#a64440"/></marker></defs><g font-family="Source Han Serif SC, SimSun, serif"><text x="380" y="25.0" font-size="21" fill="#202b33" text-anchor="middle" dominant-baseline="middle">块间因果、块内双向的可见性</text>
+<rect x="270" y="64" width="27" height="27" rx="0" fill="#eef7f2" stroke="#28654f" stroke-width="1.2"/>
+<rect x="299" y="64" width="27" height="27" rx="0" fill="#eef7f2" stroke="#28654f" stroke-width="1.2"/>
+<rect x="328" y="64" width="27" height="27" rx="0" fill="#f2f4f6" stroke="#dddddd" stroke-width="1.2"/>
+<rect x="357" y="64" width="27" height="27" rx="0" fill="#f2f4f6" stroke="#dddddd" stroke-width="1.2"/>
+<rect x="386" y="64" width="27" height="27" rx="0" fill="#f2f4f6" stroke="#dddddd" stroke-width="1.2"/>
+<rect x="415" y="64" width="27" height="27" rx="0" fill="#f2f4f6" stroke="#dddddd" stroke-width="1.2"/>
+<text x="245" y="77.0" font-size="15" fill="#697580" text-anchor="middle" dominant-baseline="middle">1</text>
+<rect x="270" y="93" width="27" height="27" rx="0" fill="#eef7f2" stroke="#28654f" stroke-width="1.2"/>
+<rect x="299" y="93" width="27" height="27" rx="0" fill="#eef7f2" stroke="#28654f" stroke-width="1.2"/>
+<rect x="328" y="93" width="27" height="27" rx="0" fill="#f2f4f6" stroke="#dddddd" stroke-width="1.2"/>
+<rect x="357" y="93" width="27" height="27" rx="0" fill="#f2f4f6" stroke="#dddddd" stroke-width="1.2"/>
+<rect x="386" y="93" width="27" height="27" rx="0" fill="#f2f4f6" stroke="#dddddd" stroke-width="1.2"/>
+<rect x="415" y="93" width="27" height="27" rx="0" fill="#f2f4f6" stroke="#dddddd" stroke-width="1.2"/>
+<text x="245" y="106.0" font-size="15" fill="#697580" text-anchor="middle" dominant-baseline="middle">2</text>
+<rect x="270" y="122" width="27" height="27" rx="0" fill="#eef7f2" stroke="#28654f" stroke-width="1.2"/>
+<rect x="299" y="122" width="27" height="27" rx="0" fill="#eef7f2" stroke="#28654f" stroke-width="1.2"/>
+<rect x="328" y="122" width="27" height="27" rx="0" fill="#eef7f2" stroke="#28654f" stroke-width="1.2"/>
+<rect x="357" y="122" width="27" height="27" rx="0" fill="#eef7f2" stroke="#28654f" stroke-width="1.2"/>
+<rect x="386" y="122" width="27" height="27" rx="0" fill="#f2f4f6" stroke="#dddddd" stroke-width="1.2"/>
+<rect x="415" y="122" width="27" height="27" rx="0" fill="#f2f4f6" stroke="#dddddd" stroke-width="1.2"/>
+<text x="245" y="135.0" font-size="15" fill="#697580" text-anchor="middle" dominant-baseline="middle">3</text>
+<rect x="270" y="151" width="27" height="27" rx="0" fill="#eef7f2" stroke="#28654f" stroke-width="1.2"/>
+<rect x="299" y="151" width="27" height="27" rx="0" fill="#eef7f2" stroke="#28654f" stroke-width="1.2"/>
+<rect x="328" y="151" width="27" height="27" rx="0" fill="#eef7f2" stroke="#28654f" stroke-width="1.2"/>
+<rect x="357" y="151" width="27" height="27" rx="0" fill="#eef7f2" stroke="#28654f" stroke-width="1.2"/>
+<rect x="386" y="151" width="27" height="27" rx="0" fill="#f2f4f6" stroke="#dddddd" stroke-width="1.2"/>
+<rect x="415" y="151" width="27" height="27" rx="0" fill="#f2f4f6" stroke="#dddddd" stroke-width="1.2"/>
+<text x="245" y="164.0" font-size="15" fill="#697580" text-anchor="middle" dominant-baseline="middle">4</text>
+<rect x="270" y="180" width="27" height="27" rx="0" fill="#eef7f2" stroke="#28654f" stroke-width="1.2"/>
+<rect x="299" y="180" width="27" height="27" rx="0" fill="#eef7f2" stroke="#28654f" stroke-width="1.2"/>
+<rect x="328" y="180" width="27" height="27" rx="0" fill="#eef7f2" stroke="#28654f" stroke-width="1.2"/>
+<rect x="357" y="180" width="27" height="27" rx="0" fill="#eef7f2" stroke="#28654f" stroke-width="1.2"/>
+<rect x="386" y="180" width="27" height="27" rx="0" fill="#eef7f2" stroke="#28654f" stroke-width="1.2"/>
+<rect x="415" y="180" width="27" height="27" rx="0" fill="#eef7f2" stroke="#28654f" stroke-width="1.2"/>
+<text x="245" y="193.0" font-size="15" fill="#697580" text-anchor="middle" dominant-baseline="middle">5</text>
+<rect x="270" y="209" width="27" height="27" rx="0" fill="#eef7f2" stroke="#28654f" stroke-width="1.2"/>
+<rect x="299" y="209" width="27" height="27" rx="0" fill="#eef7f2" stroke="#28654f" stroke-width="1.2"/>
+<rect x="328" y="209" width="27" height="27" rx="0" fill="#eef7f2" stroke="#28654f" stroke-width="1.2"/>
+<rect x="357" y="209" width="27" height="27" rx="0" fill="#eef7f2" stroke="#28654f" stroke-width="1.2"/>
+<rect x="386" y="209" width="27" height="27" rx="0" fill="#eef7f2" stroke="#28654f" stroke-width="1.2"/>
+<rect x="415" y="209" width="27" height="27" rx="0" fill="#eef7f2" stroke="#28654f" stroke-width="1.2"/>
+<text x="245" y="222.0" font-size="15" fill="#697580" text-anchor="middle" dominant-baseline="middle">6</text>
+<text x="283" y="50.0" font-size="15" fill="#697580" text-anchor="middle" dominant-baseline="middle">1</text>
+<text x="312" y="50.0" font-size="15" fill="#697580" text-anchor="middle" dominant-baseline="middle">2</text>
+<text x="341" y="50.0" font-size="15" fill="#697580" text-anchor="middle" dominant-baseline="middle">3</text>
+<text x="370" y="50.0" font-size="15" fill="#697580" text-anchor="middle" dominant-baseline="middle">4</text>
+<text x="399" y="50.0" font-size="15" fill="#697580" text-anchor="middle" dominant-baseline="middle">5</text>
+<text x="428" y="50.0" font-size="15" fill="#697580" text-anchor="middle" dominant-baseline="middle">6</text>
+<text x="120" y="113.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">行：查询位置</text>
+<text x="120" y="136.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">列：键位置</text>
+<text x="570" y="113.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">每两项为一块</text>
+<text x="570" y="136.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">绿色为允许读取</text>
+<text x="380" y="275.0" font-size="18" fill="#02468a" text-anchor="middle" dominant-baseline="middle">已完成的旧块不读取新块，可保留其多层 KV</text>
+<text x="380" y="307.0" font-size="17" fill="#9c5719" text-anchor="middle" dominant-baseline="middle">正在去噪的当前块仍需随内容变化重新计算</text></g></svg>

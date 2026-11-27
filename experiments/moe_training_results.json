@@ -1,0 +1,195 @@
+{
+  "seed": 20261029,
+  "python_version": "3.12.14",
+  "numpy_version": "2.3.5",
+  "dtype": "float64",
+  "train_samples": 512,
+  "validation_samples": 256,
+  "input_distribution": "Uniform([-1,1]^2)",
+  "target": "sin(3*x[0]) + x[1]**2",
+  "expert_count": 3,
+  "experts_per_input": 1,
+  "hidden_width": 8,
+  "parameters": 108,
+  "router_initial_bias": [
+    0.3,
+    0.0,
+    -0.3
+  ],
+  "optimizer": {
+    "name": "Adam",
+    "learning_rate": 0.01,
+    "beta1": 0.9,
+    "beta2": 0.999,
+    "epsilon": 1e-08,
+    "steps": 1000,
+    "batch_size": 512
+  },
+  "gradient_max_error": 6.010792558130973e-12,
+  "runs": [
+    {
+      "coefficient": 0.0,
+      "history": [
+        {
+          "step": 0,
+          "task_loss": 0.33855481211718697,
+          "auxiliary_loss": 0.0,
+          "load": [
+            512,
+            0,
+            0
+          ],
+          "validation_task_loss": 0.332700447699008
+        },
+        {
+          "step": 10,
+          "task_loss": 0.22567591895742506,
+          "auxiliary_loss": 0.0,
+          "load": [
+            512,
+            0,
+            0
+          ],
+          "validation_task_loss": 0.221604830655881
+        },
+        {
+          "step": 50,
+          "task_loss": 0.11276513792272266,
+          "auxiliary_loss": 0.0,
+          "load": [
+            512,
+            0,
+            0
+          ],
+          "validation_task_loss": 0.12129245480689985
+        },
+        {
+          "step": 100,
+          "task_loss": 0.09794606994159002,
+          "auxiliary_loss": 0.0,
+          "load": [
+            512,
+            0,
+            0
+          ],
+          "validation_task_loss": 0.1037975041577719
+        },
+        {
+          "step": 300,
+          "task_loss": 0.009692992255036609,
+          "auxiliary_loss": 0.0,
+          "load": [
+            509,
+            0,
+            3
+          ],
+          "validation_task_loss": 0.007963682368454102
+        },
+        {
+          "step": 600,
+          "task_loss": 0.004891245038540544,
+          "auxiliary_loss": 0.0,
+          "load": [
+            512,
+            0,
+            0
+          ],
+          "validation_task_loss": 0.004851406833583262
+        },
+        {
+          "step": 1000,
+          "task_loss": 0.002039935716908739,
+          "auxiliary_loss": 0.0,
+          "load": [
+            512,
+            0,
+            0
+          ],
+          "validation_task_loss": 0.0020113871816838246
+        }
+      ]
+    },
+    {
+      "coefficient": 0.05,
+      "history": [
+        {
+          "step": 0,
+          "task_loss": 0.33855481211718697,
+          "auxiliary_loss": 0.06558528256553159,
+          "load": [
+            512,
+            0,
+            0
+          ],
+          "validation_task_loss": 0.332700447699008
+        },
+        {
+          "step": 10,
+          "task_loss": 0.24211783309981935,
+          "auxiliary_loss": 0.05969382726662278,
+          "load": [
+            492,
+            20,
+            0
+          ],
+          "validation_task_loss": 0.23860336554963824
+        },
+        {
+          "step": 50,
+          "task_loss": 0.111297675172602,
+          "auxiliary_loss": 0.05654566170958428,
+          "load": [
+            370,
+            140,
+            2
+          ],
+          "validation_task_loss": 0.12095056518830838
+        },
+        {
+          "step": 100,
+          "task_loss": 0.19281058108854282,
+          "auxiliary_loss": 0.05001309446988657,
+          "load": [
+            169,
+            133,
+            210
+          ],
+          "validation_task_loss": 0.21516343952240446
+        },
+        {
+          "step": 300,
+          "task_loss": 0.04736663182703041,
+          "auxiliary_loss": 0.049761626418014175,
+          "load": [
+            135,
+            171,
+            206
+          ],
+          "validation_task_loss": 0.04594153306270429
+        },
+        {
+          "step": 600,
+          "task_loss": 0.015194321443919308,
+          "auxiliary_loss": 0.04978475035726335,
+          "load": [
+            158,
+            177,
+            177
+          ],
+          "validation_task_loss": 0.01567954110693915
+        },
+        {
+          "step": 1000,
+          "task_loss": 0.005806376720435184,
+          "auxiliary_loss": 0.05005911999632235,
+          "load": [
+            186,
+            143,
+            183
+          ],
+          "validation_task_loss": 0.006035749110747524
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+# NumPy version used for the recorded CPU experiments (Python 3.13.9).
+numpy==2.1.3

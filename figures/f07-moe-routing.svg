@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="277" viewBox="0 0 760 277"><defs><marker id="02468a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#02468a"/></marker><marker id="697580" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#697580"/></marker><marker id="9c5719" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#9c5719"/></marker><marker id="28654f" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#28654f"/></marker><marker id="a64440" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#a64440"/></marker></defs><g font-family="Source Han Serif SC, SimSun, serif"><rect x="15" y="102" width="100" height="60" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="65.0" y="120.0" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">当前位置</text>
+<text x="65.0" y="144.0" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">表示 x</text>
+<rect x="170" y="102" width="145" height="60" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="242.5" y="120.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">路由器</text>
+<text x="242.5" y="143.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">top-2 / 三选二</text>
+<polyline points="115,132 170,132" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<rect x="405" y="12" width="140" height="60" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="475.0" y="30.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">专家 F1</text>
+<text x="475.0" y="53.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">输出乘 2/3</text>
+<polyline points="315,132 357,132 357,42 405,42" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<polyline points="545,42 590,42 590,132 635,132" fill="none" stroke="#28654f" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#28654f)"/>
+<rect x="405" y="101" width="140" height="60" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="475.0" y="119.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">专家 F2</text>
+<text x="475.0" y="142.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">输出乘 1/3</text>
+<polyline points="315,132 357,132 357,131 405,131" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<polyline points="545,131 590,131 590,132 635,132" fill="none" stroke="#28654f" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#28654f)"/>
+<rect x="405" y="190" width="140" height="60" rx="5" fill="#f2f4f6" stroke="#697580" stroke-width="1.2"/>
+<text x="475.0" y="208.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">专家 F3</text>
+<text x="475.0" y="231.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">不执行</text>
+<polyline points="357,132 357,220 405,220" fill="none" stroke="#697580" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<rect x="635" y="102" width="110" height="60" rx="5" fill="#eef7f2" stroke="#28654f" stroke-width="1.2"/>
+<text x="690.0" y="120.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">加权相加</text>
+<text x="690.0" y="143.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">输出 y</text>
+<text x="170" y="244.0" font-size="17" fill="#697580" text-anchor="start" dominant-baseline="middle">本例原概率：0.6、0.3、0.1</text></g></svg>

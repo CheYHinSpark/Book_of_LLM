@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="297" viewBox="0 0 760 297"><defs><marker id="02468a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#02468a"/></marker><marker id="697580" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#697580"/></marker><marker id="9c5719" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#9c5719"/></marker><marker id="28654f" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#28654f"/></marker><marker id="a64440" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#a64440"/></marker></defs><g font-family="Source Han Serif SC, SimSun, serif"><text x="380" y="20.0" font-size="21" fill="#202b33" text-anchor="middle" dominant-baseline="middle">幅度的作用，需要把反向路径一起画出来</text>
+<rect x="15" y="65" width="165" height="62" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="97.5" y="84.0" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">残差 h</text>
+<text x="97.5" y="108.0" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">保留原始幅度</text>
+<rect x="265" y="65" width="190" height="62" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="360.0" y="84.0" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">RMSNorm(h)</text>
+<text x="360.0" y="108.0" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">前向尺度近似消除</text>
+<rect x="550" y="65" width="195" height="62" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="647.5" y="84.0" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">Q、K、V 与注意力</text>
+<text x="647.5" y="108.0" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">多个后续查询读取</text>
+<polyline points="180,96 265,96" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<polyline points="455,96 550,96" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<polyline points="550,190 455,190" fill="none" stroke="#9c5719" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#9c5719)"/>
+<polyline points="265,190 180,190" fill="none" stroke="#9c5719" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#9c5719)"/>
+<rect x="265" y="163" width="190" height="56" rx="5" fill="#fff3e5" stroke="#02468a" stroke-width="1.2"/>
+<text x="360.0" y="180.0" font-size="16" fill="#202b33" text-anchor="middle" dominant-baseline="middle">通过归一化 Jacobian</text>
+<text x="360.0" y="202.0" font-size="16" fill="#202b33" text-anchor="middle" dominant-baseline="middle">局部增益约 1/‖h‖</text>
+<text x="650" y="178.5" font-size="17" fill="#9c5719" text-anchor="middle" dominant-baseline="middle">V 路径回传</text>
+<text x="650" y="201.5" font-size="17" fill="#9c5719" text-anchor="middle" dominant-baseline="middle">AᵀG 汇聚梯度</text>
+<text x="94" y="179.0" font-size="16" fill="#9c5719" text-anchor="middle" dominant-baseline="middle">回到残差支路</text>
+<text x="94" y="201.0" font-size="16" fill="#9c5719" text-anchor="middle" dominant-baseline="middle">另加恒等旁路梯度</text>
+<text x="380" y="261.0" font-size="17" fill="#697580" text-anchor="middle" dominant-baseline="middle">V-scale 改 V 的前向值与反向规则；仅反向对照保留前向值</text></g></svg>

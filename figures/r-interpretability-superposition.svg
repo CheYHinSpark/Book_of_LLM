@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="292" viewBox="0 0 760 292"><defs><marker id="02468a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#02468a"/></marker><marker id="697580" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#697580"/></marker><marker id="9c5719" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#9c5719"/></marker><marker id="28654f" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#28654f"/></marker><marker id="a64440" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#a64440"/></marker></defs><g font-family="Source Han Serif SC, SimSun, serif"><text x="380" y="22.0" font-size="21" fill="#202b33" text-anchor="middle" dominant-baseline="middle">三个稀疏特征方向，共用二维空间</text>
+<polyline points="165,153 265,153" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<text x="286" y="153.0" font-size="20" fill="#02468a" text-anchor="middle" dominant-baseline="middle">d₁</text>
+<polyline points="165,153 115,66" fill="none" stroke="#9c5719" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#9c5719)"/>
+<text x="98" y="51.0" font-size="20" fill="#9c5719" text-anchor="middle" dominant-baseline="middle">d₂</text>
+<polyline points="165,153 115,240" fill="none" stroke="#28654f" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#28654f)"/>
+<text x="95" y="253.0" font-size="20" fill="#28654f" text-anchor="middle" dominant-baseline="middle">d₃</text>
+<circle cx="165" cy="153" r="3" fill="#697580" stroke="#697580" stroke-width="1.6"/>
+<rect x="353" y="62" width="385" height="62" rx="5" fill="#eef7f2" stroke="#02468a" stroke-width="1.2"/>
+<text x="545.5" y="81.0" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">单特征激活：三个方向可区分</text>
+<text x="545.5" y="105.0" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">每次只使用一部分字典</text>
+<rect x="353" y="155" width="385" height="66" rx="5" fill="#fff3e5" stroke="#02468a" stroke-width="1.2"/>
+<text x="545.5" y="176.0" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">三个同时激活：d₁ + d₂ + d₃ = 0</text>
+<text x="545.5" y="200.0" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">与全不激活发生碰撞</text>
+<text x="525" y="251.0" font-size="16" fill="#697580" text-anchor="middle" dominant-baseline="middle">该固定构造展示稀疏性条件，不是训练结果</text></g></svg>

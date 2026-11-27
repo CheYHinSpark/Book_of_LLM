@@ -1,0 +1,94 @@
+{
+  "scope": "Known structural computations and exact finite dictionary, not a trained LM or SAE",
+  "seed": 20261126,
+  "python": "3.13.2",
+  "numpy": "2.3.2",
+  "probe": {
+    "train_size": 256,
+    "test_size": 256,
+    "unused_copy_probe_accuracy": 1.0,
+    "random_label_control_accuracy": 0.515625,
+    "probe_weight": [
+      0.9999999999999982
+    ],
+    "clean_margin": 2.0,
+    "corrupt_margin": -2.0,
+    "patches": [
+      {
+        "patch": "none",
+        "margin": -2.0,
+        "recovery": 0.0
+      },
+      {
+        "patch": "copy",
+        "margin": -2.0,
+        "recovery": 0.0
+      },
+      {
+        "patch": "used",
+        "margin": 2.0,
+        "recovery": 1.0
+      },
+      {
+        "patch": "both",
+        "margin": 2.0,
+        "recovery": 1.0
+      }
+    ]
+  },
+  "redundancy": {
+    "clean_one_deleted_other_deleted_both_deleted": [
+      1,
+      1,
+      1,
+      0
+    ]
+  },
+  "superposition": {
+    "dictionary": [
+      [
+        1.0,
+        -0.5,
+        -0.5
+      ],
+      [
+        0.0,
+        0.8660254037844386,
+        -0.8660254037844386
+      ]
+    ],
+    "binary_patterns": 8,
+    "distinct_activations": 7,
+    "all_on_vs_all_off_error": 0.0,
+    "gram_matrix": [
+      [
+        1.0,
+        -0.5,
+        -0.5
+      ],
+      [
+        -0.5,
+        0.9999999999999999,
+        -0.4999999999999999
+      ],
+      [
+        -0.5,
+        -0.4999999999999999,
+        0.9999999999999999
+      ]
+    ]
+  },
+  "rescaling": {
+    "scale": 0.1,
+    "original_l1": 3.0,
+    "rescaled_l1": 0.30000000000000004,
+    "reconstruction_error": 0.0
+  },
+  "normalization": {
+    "actual_margin": 1.0,
+    "separately_normalized_sum": 1.414213562373095,
+    "shared_denominator_sum": 1.0,
+    "after_delete_recomputed": 1.414213562373095,
+    "after_delete_frozen": 1.0
+  }
+}

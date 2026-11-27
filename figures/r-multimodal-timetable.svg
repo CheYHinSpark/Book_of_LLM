@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="292" viewBox="0 0 760 292"><defs><marker id="02468a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#02468a"/></marker><marker id="697580" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#697580"/></marker><marker id="9c5719" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#9c5719"/></marker><marker id="28654f" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#28654f"/></marker><marker id="a64440" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#a64440"/></marker></defs><g font-family="Source Han Serif SC, SimSun, serif"><text x="380" y="19.0" font-size="21" fill="#202b33" text-anchor="middle" dominant-baseline="middle">同一时刻表：完整行与裁错区域</text>
+<rect x="25" y="60" width="130" height="38" rx="0" fill="white" stroke="#697580" stroke-width="1.2"/>
+<text x="90" y="79.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">车次</text>
+<rect x="155" y="60" width="130" height="38" rx="0" fill="white" stroke="#697580" stroke-width="1.2"/>
+<text x="220" y="79.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">目的地</text>
+<rect x="285" y="60" width="130" height="38" rx="0" fill="white" stroke="#697580" stroke-width="1.2"/>
+<text x="350" y="79.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">发车</text>
+<rect x="25" y="98" width="130" height="38" rx="0" fill="white" stroke="#697580" stroke-width="1.2"/>
+<text x="90" y="117.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">G101</text>
+<rect x="155" y="98" width="130" height="38" rx="0" fill="white" stroke="#697580" stroke-width="1.2"/>
+<text x="220" y="117.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">苏州</text>
+<rect x="285" y="98" width="130" height="38" rx="0" fill="white" stroke="#697580" stroke-width="1.2"/>
+<text x="350" y="117.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">18:10</text>
+<rect x="25" y="136" width="130" height="38" rx="0" fill="white" stroke="#697580" stroke-width="1.2"/>
+<text x="90" y="155.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">G103</text>
+<rect x="155" y="136" width="130" height="38" rx="0" fill="white" stroke="#697580" stroke-width="1.2"/>
+<text x="220" y="155.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">无锡</text>
+<rect x="285" y="136" width="130" height="38" rx="0" fill="white" stroke="#697580" stroke-width="1.2"/>
+<text x="350" y="155.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">18:40</text>
+<rect x="25" y="174" width="130" height="38" rx="0" fill="#eef7f2" stroke="#697580" stroke-width="1.2"/>
+<text x="90" y="193.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">G105</text>
+<rect x="155" y="174" width="130" height="38" rx="0" fill="#eef7f2" stroke="#697580" stroke-width="1.2"/>
+<text x="220" y="193.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">苏州</text>
+<rect x="285" y="174" width="130" height="38" rx="0" fill="#eef7f2" stroke="#697580" stroke-width="1.2"/>
+<text x="350" y="193.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">19:20</text>
+<rect x="24" y="173" width="392" height="41" rx="0" fill="none" stroke="#28654f" stroke-width="1.2" stroke-dasharray="6 5"/>
+<text x="220" y="244.0" font-size="17" fill="#28654f" text-anchor="middle" dominant-baseline="middle">绿色框：末班车所需的整行证据</text>
+<rect x="470" y="69" width="265" height="58" rx="5" fill="#eef7f2" stroke="#02468a" stroke-width="1.2"/>
+<text x="602.5" y="86.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">正确图像块组合</text>
+<text x="602.5" y="109.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">苏州 ↔ 19:20，保留同行关系</text>
+<rect x="470" y="155" width="265" height="58" rx="5" fill="#fff3e5" stroke="#02468a" stroke-width="1.2"/>
+<text x="602.5" y="172.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">裁错：只留最右侧时间列</text>
+<text x="602.5" y="195.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">19:20 无法对应到目的地</text>
+<polyline points="416,194 442,194 442,98 470,98" fill="none" stroke="#28654f" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#28654f)"/>
+<text x="600" y="244.0" font-size="15" fill="#697580" text-anchor="middle" dominant-baseline="middle">框表示裁剪区域，非真实编码器测量</text></g></svg>

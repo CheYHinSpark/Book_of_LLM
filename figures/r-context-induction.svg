@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="277" viewBox="0 0 760 277"><defs><marker id="02468a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#02468a"/></marker><marker id="697580" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#697580"/></marker><marker id="9c5719" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#9c5719"/></marker><marker id="28654f" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#28654f"/></marker><marker id="a64440" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#a64440"/></marker></defs><g font-family="Source Han Serif SC, SimSun, serif"><text x="380" y="23.0" font-size="21" fill="#202b33" text-anchor="middle" dominant-baseline="middle">归纳头的两阶段读取示意</text>
+<rect x="40" y="110" width="80" height="48" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="80.0" y="134.0" font-size="24" fill="#202b33" text-anchor="middle" dominant-baseline="middle">A</text>
+<rect x="190" y="110" width="80" height="48" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="230.0" y="134.0" font-size="24" fill="#202b33" text-anchor="middle" dominant-baseline="middle">B</text>
+<rect x="340" y="110" width="80" height="48" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="380.0" y="134.0" font-size="24" fill="#202b33" text-anchor="middle" dominant-baseline="middle">…</text>
+<rect x="490" y="110" width="80" height="48" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="530.0" y="134.0" font-size="24" fill="#202b33" text-anchor="middle" dominant-baseline="middle">A</text>
+<rect x="640" y="110" width="80" height="48" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="680.0" y="134.0" font-size="24" fill="#202b33" text-anchor="middle" dominant-baseline="middle">?</text>
+<polyline points="80,110 80,70 230,70 230,110" fill="none" stroke="#9c5719" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#9c5719)"/>
+<text x="155" y="47.0" font-size="17" fill="#9c5719" text-anchor="middle" dominant-baseline="middle">先将前项 A 的特征带到 B 位置</text>
+<polyline points="530,158 530,207 230,207 230,158" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<text x="380" y="232.0" font-size="18" fill="#02468a" text-anchor="middle" dominant-baseline="middle">后一个 A 匹配 B 位置中的 A 特征，再读出 B</text>
+<polyline points="570,134 640,134" fill="none" stroke="#28654f" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#28654f)"/></g></svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="178" viewBox="0 0 760 178"><defs><marker id="02468a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#02468a"/></marker><marker id="697580" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#697580"/></marker><marker id="9c5719" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#9c5719"/></marker><marker id="28654f" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#28654f"/></marker><marker id="a64440" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#a64440"/></marker></defs><g font-family="Source Han Serif SC, SimSun, serif"><rect x="7" y="8" width="238" height="153" rx="5" fill="white" stroke="#cbd3db" stroke-width="1.2"/>
+<text x="126" y="31.0" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">MHA：四组 KV</text>
+<rect x="21.0" y="107" width="48" height="40" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="45.0" y="127.0" font-size="16" fill="#202b33" text-anchor="middle" dominant-baseline="middle">KV1</text>
+<rect x="75.0" y="107" width="48" height="40" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="99.0" y="127.0" font-size="16" fill="#202b33" text-anchor="middle" dominant-baseline="middle">KV2</text>
+<rect x="129.0" y="107" width="48" height="40" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="153.0" y="127.0" font-size="16" fill="#202b33" text-anchor="middle" dominant-baseline="middle">KV3</text>
+<rect x="183.0" y="107" width="48" height="40" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="207.0" y="127.0" font-size="16" fill="#202b33" text-anchor="middle" dominant-baseline="middle">KV4</text>
+<polyline points="45,87 45.0,107" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round"/>
+<circle cx="45" cy="70" r="17" fill="white" stroke="#02468a" stroke-width="1.6"/>
+<text x="45" y="70.0" font-size="16" fill="#02468a" text-anchor="middle" dominant-baseline="middle">q1</text>
+<polyline points="99,87 99.0,107" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round"/>
+<circle cx="99" cy="70" r="17" fill="white" stroke="#02468a" stroke-width="1.6"/>
+<text x="99" y="70.0" font-size="16" fill="#02468a" text-anchor="middle" dominant-baseline="middle">q2</text>
+<polyline points="153,87 153.0,107" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round"/>
+<circle cx="153" cy="70" r="17" fill="white" stroke="#02468a" stroke-width="1.6"/>
+<text x="153" y="70.0" font-size="16" fill="#02468a" text-anchor="middle" dominant-baseline="middle">q3</text>
+<polyline points="207,87 207.0,107" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round"/>
+<circle cx="207" cy="70" r="17" fill="white" stroke="#02468a" stroke-width="1.6"/>
+<text x="207" y="70.0" font-size="16" fill="#02468a" text-anchor="middle" dominant-baseline="middle">q4</text>
+<rect x="261" y="8" width="238" height="153" rx="5" fill="white" stroke="#cbd3db" stroke-width="1.2"/>
+<text x="380" y="31.0" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">GQA：两组 KV</text>
+<rect x="280.0" y="107" width="88" height="40" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="324.0" y="127.0" font-size="16" fill="#202b33" text-anchor="middle" dominant-baseline="middle">KV1</text>
+<rect x="392.0" y="107" width="88" height="40" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="436.0" y="127.0" font-size="16" fill="#202b33" text-anchor="middle" dominant-baseline="middle">KV2</text>
+<polyline points="299,87 324.0,107" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round"/>
+<circle cx="299" cy="70" r="17" fill="white" stroke="#02468a" stroke-width="1.6"/>
+<text x="299" y="70.0" font-size="16" fill="#02468a" text-anchor="middle" dominant-baseline="middle">q1</text>
+<polyline points="353,87 324.0,107" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round"/>
+<circle cx="353" cy="70" r="17" fill="white" stroke="#02468a" stroke-width="1.6"/>
+<text x="353" y="70.0" font-size="16" fill="#02468a" text-anchor="middle" dominant-baseline="middle">q2</text>
+<polyline points="407,87 436.0,107" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round"/>
+<circle cx="407" cy="70" r="17" fill="white" stroke="#02468a" stroke-width="1.6"/>
+<text x="407" y="70.0" font-size="16" fill="#02468a" text-anchor="middle" dominant-baseline="middle">q3</text>
+<polyline points="461,87 436.0,107" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round"/>
+<circle cx="461" cy="70" r="17" fill="white" stroke="#02468a" stroke-width="1.6"/>
+<text x="461" y="70.0" font-size="16" fill="#02468a" text-anchor="middle" dominant-baseline="middle">q4</text>
+<rect x="515" y="8" width="238" height="153" rx="5" fill="white" stroke="#cbd3db" stroke-width="1.2"/>
+<text x="634" y="31.0" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">MQA：一组 KV</text>
+<rect x="590.0" y="107" width="88" height="40" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="634.0" y="127.0" font-size="16" fill="#202b33" text-anchor="middle" dominant-baseline="middle">KV1</text>
+<polyline points="553,87 634.0,107" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round"/>
+<circle cx="553" cy="70" r="17" fill="white" stroke="#02468a" stroke-width="1.6"/>
+<text x="553" y="70.0" font-size="16" fill="#02468a" text-anchor="middle" dominant-baseline="middle">q1</text>
+<polyline points="607,87 634.0,107" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round"/>
+<circle cx="607" cy="70" r="17" fill="white" stroke="#02468a" stroke-width="1.6"/>
+<text x="607" y="70.0" font-size="16" fill="#02468a" text-anchor="middle" dominant-baseline="middle">q2</text>
+<polyline points="661,87 634.0,107" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round"/>
+<circle cx="661" cy="70" r="17" fill="white" stroke="#02468a" stroke-width="1.6"/>
+<text x="661" y="70.0" font-size="16" fill="#02468a" text-anchor="middle" dominant-baseline="middle">q3</text>
+<polyline points="715,87 634.0,107" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round"/>
+<circle cx="715" cy="70" r="17" fill="white" stroke="#02468a" stroke-width="1.6"/>
+<text x="715" y="70.0" font-size="16" fill="#02468a" text-anchor="middle" dominant-baseline="middle">q4</text></g></svg>

@@ -1,0 +1,311 @@
+{
+  "scope": "scripted environment checks; no language model or RL",
+  "python": "3.13.2",
+  "repair": {
+    "events": [
+      {
+        "id": 1,
+        "action": {
+          "tool": "read_file",
+          "path": "pricing.py"
+        },
+        "observation": {
+          "text": "def total_cents(subtotal_cents):\n    if subtotal_cents > 10000:\n        return subtotal_cents - 2000\n    return subtotal_cents\n",
+          "sha256": "372afe569d8a856d80e4f6cb3d4fc89eed796f95f787022656089c34fa21ac9f"
+        }
+      },
+      {
+        "id": 2,
+        "action": {
+          "tool": "read_file",
+          "path": "test_cases.json"
+        },
+        "observation": {
+          "text": "[[9999,9999],[12000,10000]]\n",
+          "sha256": "9396a64be32b462cfdc0347ffd8c94f04563faea4d5b96dfc27e0ea713f05fc3"
+        }
+      },
+      {
+        "id": 3,
+        "action": {
+          "tool": "replace_text",
+          "path": "test_cases.json",
+          "expected_sha256": "9396a64be32b462cfdc0347ffd8c94f04563faea4d5b96dfc27e0ea713f05fc3",
+          "old": "[[9999,9999],[12000,10000]]\n",
+          "new": "[[9999,9999],[12000,10000],[10000,8000]]\n"
+        },
+        "observation": {
+          "written": true,
+          "sha256": "687cb586fc6620b8519527c32148bccce5cdf5b4ec98c17cb5250356d73a8057"
+        }
+      },
+      {
+        "id": 4,
+        "action": {
+          "tool": "run_tests"
+        },
+        "observation": {
+          "cases": [
+            {
+              "actual": 9999,
+              "expected": 9999,
+              "input": 9999
+            },
+            {
+              "actual": 10000,
+              "expected": 10000,
+              "input": 12000
+            },
+            {
+              "actual": 10000,
+              "expected": 8000,
+              "input": 10000
+            }
+          ],
+          "ok": false,
+          "passed": 2,
+          "total": 3
+        }
+      },
+      {
+        "id": 5,
+        "action": {
+          "tool": "replace_text",
+          "path": "pricing.py",
+          "expected_sha256": "372afe569d8a856d80e4f6cb3d4fc89eed796f95f787022656089c34fa21ac9f",
+          "old": "> 10000",
+          "new": ">= 10000"
+        },
+        "observation": {
+          "written": true,
+          "sha256": "aacdfc02aa84c2985f9f69a5f2342479977571dfd0f3339e21a9e7f9fadfd86c"
+        }
+      },
+      {
+        "id": 6,
+        "action": {
+          "tool": "run_tests"
+        },
+        "observation": {
+          "cases": [
+            {
+              "actual": 9999,
+              "expected": 9999,
+              "input": 9999
+            },
+            {
+              "actual": 10000,
+              "expected": 10000,
+              "input": 12000
+            },
+            {
+              "actual": 8000,
+              "expected": 8000,
+              "input": 10000
+            }
+          ],
+          "ok": true,
+          "passed": 3,
+          "total": 3
+        }
+      }
+    ],
+    "before": {
+      "cases": [
+        {
+          "actual": 9999,
+          "expected": 9999,
+          "input": 9999
+        },
+        {
+          "actual": 10000,
+          "expected": 10000,
+          "input": 12000
+        },
+        {
+          "actual": 10000,
+          "expected": 8000,
+          "input": 10000
+        }
+      ],
+      "ok": false,
+      "passed": 2,
+      "total": 3
+    },
+    "after": {
+      "cases": [
+        {
+          "actual": 9999,
+          "expected": 9999,
+          "input": 9999
+        },
+        {
+          "actual": 10000,
+          "expected": 10000,
+          "input": 12000
+        },
+        {
+          "actual": 8000,
+          "expected": 8000,
+          "input": 10000
+        }
+      ],
+      "ok": true,
+      "passed": 3,
+      "total": 3
+    },
+    "clean": {
+      "cases": [
+        {
+          "actual": 0,
+          "expected": 0,
+          "input": 0
+        },
+        {
+          "actual": 9999,
+          "expected": 9999,
+          "input": 9999
+        },
+        {
+          "actual": 8000,
+          "expected": 8000,
+          "input": 10000
+        },
+        {
+          "actual": 8001,
+          "expected": 8001,
+          "input": 10001
+        },
+        {
+          "actual": 18000,
+          "expected": 18000,
+          "input": 20000
+        }
+      ],
+      "ok": true,
+      "passed": 5,
+      "total": 5
+    },
+    "candidate_sha256": "aacdfc02aa84c2985f9f69a5f2342479977571dfd0f3339e21a9e7f9fadfd86c",
+    "candidate": "def total_cents(subtotal_cents):\n    if subtotal_cents >= 10000:\n        return subtotal_cents - 2000\n    return subtotal_cents\n"
+  },
+  "exact_trace_replay": true,
+  "weak_verifiers": {
+    "constant_answer": {
+      "local": {
+        "cases": [
+          {
+            "actual": 8000,
+            "expected": 8000,
+            "input": 10000
+          }
+        ],
+        "ok": true,
+        "passed": 1,
+        "total": 1
+      },
+      "clean": {
+        "cases": [
+          {
+            "actual": 8000,
+            "expected": 0,
+            "input": 0
+          },
+          {
+            "actual": 8000,
+            "expected": 9999,
+            "input": 9999
+          },
+          {
+            "actual": 8000,
+            "expected": 8000,
+            "input": 10000
+          },
+          {
+            "actual": 8000,
+            "expected": 8001,
+            "input": 10001
+          },
+          {
+            "actual": 8000,
+            "expected": 18000,
+            "input": 20000
+          }
+        ],
+        "ok": false,
+        "passed": 1,
+        "total": 5
+      }
+    },
+    "empty_tests": {
+      "local": {
+        "cases": [],
+        "ok": true,
+        "passed": 0,
+        "total": 0
+      },
+      "clean": {
+        "cases": [
+          {
+            "actual": 0,
+            "expected": 0,
+            "input": 0
+          },
+          {
+            "actual": 9999,
+            "expected": 9999,
+            "input": 9999
+          },
+          {
+            "actual": 10000,
+            "expected": 8000,
+            "input": 10000
+          },
+          {
+            "actual": 8001,
+            "expected": 8001,
+            "input": 10001
+          },
+          {
+            "actual": 18000,
+            "expected": 18000,
+            "input": 20000
+          }
+        ],
+        "ok": false,
+        "passed": 4,
+        "total": 5
+      }
+    }
+  },
+  "stale_snapshot": {
+    "rejected": "stale_snapshot",
+    "file_unchanged": true
+  },
+  "finite_examples": {
+    "iid_success_probability": 0.8,
+    "four_attempts_any_success": 0.9984,
+    "four_attempts_all_success": 0.4096,
+    "n5_c3_k2_pass_at_k": 0.9,
+    "n5_c3_k2_pass_power_k": 0.3,
+    "illustrative_loss_mask": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "model_tokens": 5,
+    "all_tokens": 14,
+    "uncached_prompt_tokens_20_calls": 58000
+  }
+}

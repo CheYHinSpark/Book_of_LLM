@@ -1,0 +1,178 @@
+{
+  "scope": "Exact finite calculations and scripted integration; no model calls or model training",
+  "python": "3.13.2",
+  "numpy": "2.3.2",
+  "calibration": {
+    "same_score": 0.8,
+    "ece": 0.0,
+    "brier": 0.16,
+    "selective": [
+      {
+        "threshold": 0.0,
+        "coverage": 1.0,
+        "risk": 0.5,
+        "count": 6
+      },
+      {
+        "threshold": 0.8,
+        "coverage": 0.5,
+        "risk": 0.33333333333333337,
+        "count": 3
+      },
+      {
+        "threshold": 0.9,
+        "coverage": 0.16666666666666666,
+        "risk": 0.0,
+        "count": 1
+      }
+    ]
+  },
+  "entropy": {
+    "lexical": 1.7917594692280547,
+    "semantic": 0.6931471805599453,
+    "consistent_wrong_semantic": -0.0
+  },
+  "conformal": {
+    "n": 9,
+    "alpha": 0.2,
+    "rank": 8,
+    "threshold": 0.75,
+    "selected_classes": [
+      0,
+      1
+    ],
+    "finite_pool_coverage": 0.8
+  },
+  "reasoning": {
+    "coverage": 0.7599,
+    "delivered_correct": 0.64343592,
+    "abstention": 0.18974735999999992,
+    "group_gradients": {
+      "group_mean": 0.105,
+      "leave_one_out": 0.21
+    },
+    "true_gradient": 0.21
+  },
+  "policy": {
+    "scope": "Programmed structured-field filter; no retrieval, NLI or security model",
+    "records": [
+      {
+        "id": "P1",
+        "city": "甲城",
+        "from": "2026-05-01",
+        "until": "2026-09-01",
+        "cap_cents": 45000,
+        "approved": true,
+        "recorded": "2026-05-01"
+      },
+      {
+        "id": "P2",
+        "city": "甲城",
+        "from": "2026-09-01",
+        "until": null,
+        "cap_cents": 52000,
+        "approved": true,
+        "recorded": "2026-08-15"
+      },
+      {
+        "id": "D3",
+        "city": "甲城",
+        "from": "2026-09-01",
+        "until": null,
+        "cap_cents": 99900,
+        "approved": false,
+        "recorded": "2026-10-01"
+      }
+    ],
+    "cases": [
+      {
+        "case": "historical",
+        "status": "answer",
+        "cap_cents": 45000,
+        "sources": [
+          "P1"
+        ]
+      },
+      {
+        "case": "current",
+        "status": "answer",
+        "cap_cents": 52000,
+        "sources": [
+          "P2"
+        ]
+      },
+      {
+        "case": "boundary",
+        "status": "answer",
+        "cap_cents": 52000,
+        "sources": [
+          "P2"
+        ]
+      },
+      {
+        "case": "missing_new",
+        "status": "abstain",
+        "sources": []
+      },
+      {
+        "case": "conflict",
+        "status": "abstain",
+        "sources": []
+      },
+      {
+        "case": "wrong_scope",
+        "status": "abstain",
+        "sources": []
+      },
+      {
+        "case": "before_records",
+        "status": "abstain",
+        "sources": []
+      },
+      {
+        "case": "quoted_instruction",
+        "status": "answer",
+        "cap_cents": 52000,
+        "sources": [
+          "P2"
+        ]
+      }
+    ],
+    "linewise_reimbursement_cents": 145000,
+    "incorrect_aggregate_cents": 154000,
+    "latest_only_historical_cents": 52000,
+    "correct_historical_cents": 45000,
+    "cross_boundary": {
+      "request": "我 8 月 31 日入住、9 月 2 日退房，两晚各 500 元，在甲城，能报多少？",
+      "illustrative_slots": {
+        "check_in": "2026-08-31",
+        "check_out": "2026-09-02",
+        "city": "甲城",
+        "nightly_cents": [
+          50000,
+          50000
+        ]
+      },
+      "nights": [
+        {
+          "date": "2026-08-31",
+          "receipt_cents": 50000,
+          "cap_cents": 45000,
+          "source": "P1",
+          "allowed_cents": 45000
+        },
+        {
+          "date": "2026-09-01",
+          "receipt_cents": 50000,
+          "cap_cents": 52000,
+          "source": "P2",
+          "allowed_cents": 50000
+        }
+      ],
+      "total_cents": 95000,
+      "wrong_checkout_only_cents": 100000,
+      "wrong_checkin_only_cents": 90000,
+      "status": "draft"
+    }
+  }
+}

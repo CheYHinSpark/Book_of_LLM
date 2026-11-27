@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="312" viewBox="0 0 760 312"><defs><marker id="02468a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#02468a"/></marker><marker id="697580" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#697580"/></marker><marker id="9c5719" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#9c5719"/></marker><marker id="28654f" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#28654f"/></marker><marker id="a64440" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#a64440"/></marker></defs><g font-family="Source Han Serif SC, SimSun, serif"><text x="380" y="25.0" font-size="21" fill="#202b33" text-anchor="middle" dominant-baseline="middle">循环发生在深度方向；序列位置保持不变</text>
+<rect x="12" y="100" width="130" height="68" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="77.0" y="134.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">输入表示 H⁽⁰⁾</text>
+<rect x="162" y="100" width="130" height="68" rx="5" fill="#fff3e5" stroke="#02468a" stroke-width="1.2"/>
+<text x="227.0" y="134.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">共享核心 Fθ</text>
+<polyline points="142,134 162,134" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<rect x="312" y="100" width="130" height="68" rx="5" fill="#fff3e5" stroke="#02468a" stroke-width="1.2"/>
+<text x="377.0" y="134.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">共享核心 Fθ</text>
+<polyline points="292,134 312,134" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<rect x="462" y="100" width="130" height="68" rx="5" fill="#fff3e5" stroke="#02468a" stroke-width="1.2"/>
+<text x="527.0" y="134.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">共享核心 Fθ</text>
+<polyline points="442,134 462,134" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<rect x="612" y="100" width="130" height="68" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="677.0" y="134.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">输出头</text>
+<polyline points="592,134 612,134" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<polyline points="227,174 227,222 527,222 527,174" fill="none" stroke="#9c5719" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polyline points="377,174 377,222" fill="none" stroke="#9c5719" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<text x="377" y="251.0" font-size="18" fill="#9c5719" text-anchor="middle" dominant-baseline="middle">三次调用同一组 θ；隐藏状态不同，参数存储一份</text>
+<text x="380" y="282.0" font-size="17" fill="#697580" text-anchor="middle" dominant-baseline="middle">展开深度增加 → 矩阵运算、激活与分轮缓存仍有成本</text></g></svg>

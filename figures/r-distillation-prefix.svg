@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="277" viewBox="0 0 760 277"><defs><marker id="02468a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#02468a"/></marker><marker id="697580" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#697580"/></marker><marker id="9c5719" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#9c5719"/></marker><marker id="28654f" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#28654f"/></marker><marker id="a64440" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#a64440"/></marker></defs><g font-family="Source Han Serif SC, SimSun, serif"><text x="380" y="23.0" font-size="21" fill="#202b33" text-anchor="middle" dominant-baseline="middle">谁生成前缀与怎样匹配分布是两个选择</text>
+<rect x="15" y="75" width="170" height="60" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="100.0" y="93.0" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">教师前缀</text>
+<text x="100.0" y="117.0" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">教师到达的状态</text>
+<rect x="15" y="165" width="170" height="60" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="100.0" y="183.0" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">学生前缀</text>
+<text x="100.0" y="207.0" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">学生到达的状态</text>
+<rect x="300" y="115" width="180" height="65" rx="5" fill="#fff3e5" stroke="#9c5719" stroke-width="1.2"/>
+<text x="390.0" y="135.5" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">同一可见前缀</text>
+<text x="390.0" y="159.5" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">教师 q 与学生 p</text>
+<polyline points="185,105 240,105 240,137 300,137" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<polyline points="185,195 240,195 240,160 300,160" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<rect x="580" y="115" width="165" height="65" rx="5" fill="#eef7f2" stroke="#28654f" stroke-width="1.2"/>
+<text x="662.5" y="136.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">匹配目标</text>
+<text x="662.5" y="159.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">正向 KL / 反向 KL</text>
+<polyline points="480,147 580,147" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<text x="380" y="248.0" font-size="18" fill="#697580" text-anchor="middle" dominant-baseline="middle">教师在学生状态上给反馈，不等于把学生的错误当正确答案</text></g></svg>

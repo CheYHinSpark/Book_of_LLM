@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="312" viewBox="0 0 760 312"><defs><marker id="02468a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#02468a"/></marker><marker id="697580" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#697580"/></marker><marker id="9c5719" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#9c5719"/></marker><marker id="28654f" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#28654f"/></marker><marker id="a64440" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#a64440"/></marker></defs><g font-family="Source Han Serif SC, SimSun, serif"><text x="380" y="22.0" font-size="21" fill="#202b33" text-anchor="middle" dominant-baseline="middle">从问题约束到可验收的交付物</text>
+<rect x="15" y="65" width="130" height="65" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="80.0" y="86.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">问题</text>
+<text x="80.0" y="109.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">日期与城市</text>
+<rect x="215" y="65" width="130" height="65" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="280.0" y="86.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">来源</text>
+<text x="280.0" y="109.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">版本与适用范围</text>
+<rect x="415" y="65" width="130" height="65" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="480.0" y="86.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">执行</text>
+<text x="480.0" y="109.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">规则与逐项计算</text>
+<rect x="615" y="65" width="130" height="65" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="680.0" y="86.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">交付</text>
+<text x="680.0" y="109.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">草稿或弃答</text>
+<polyline points="145,98 215,98" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<polyline points="345,98 415,98" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<polyline points="545,98 615,98" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<rect x="215" y="185" width="330" height="55" rx="5" fill="#eef7f2" stroke="#02468a" stroke-width="1.2"/>
+<text x="380.0" y="201.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">独立验收：版本、来源、金额与状态</text>
+<text x="380.0" y="224.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">逐项记录失败，保留可回查原文</text>
+<polyline points="680,130 680,212 545,212" fill="none" stroke="#9c5719" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#9c5719)"/>
+<text x="380" y="278.0" font-size="17" fill="#697580" text-anchor="middle" dominant-baseline="middle">语言模型可参与解析与表达；工具、检索、权限和验收另有明确职责</text></g></svg>

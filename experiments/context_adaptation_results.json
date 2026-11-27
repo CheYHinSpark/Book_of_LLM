@@ -1,0 +1,85 @@
+{
+  "scope": "finite untrained mechanisms, no LLM or large-model adaptation",
+  "python": "3.13.2",
+  "numpy": "2.3.2",
+  "bayes": {
+    "ambiguous": [
+      0.5,
+      0.5
+    ],
+    "identified": [
+      0.1,
+      0.9
+    ],
+    "wrong_label": [
+      0.9,
+      0.1
+    ],
+    "order_error": 0.0
+  },
+  "linear": {
+    "one_step_weights": [
+      0.5,
+      -1.0
+    ],
+    "query_one_step": -0.5,
+    "linear_attention_query": -0.5,
+    "equivalence_error": 0.0,
+    "ridge_weights": [
+      1.0,
+      -0.8
+    ],
+    "ridge_query": 0.19999999999999996,
+    "changed_examples_query": 1.75,
+    "fixed_projection_unchanged": true
+  },
+  "entropy": {
+    "before_probability_correct": 0.2,
+    "after_probability_correct": 0.039303428302433316,
+    "before_entropy": 0.5004024235381879,
+    "after_entropy": 0.16572405206086988,
+    "gradient_error": 1.433908547454621e-12
+  },
+  "causal": {
+    "observed_updates": [
+      {
+        "x": 1.0,
+        "observed_y": 2.0,
+        "prediction_before": 0.0,
+        "phi_after": 0.2
+      },
+      {
+        "x": 2.0,
+        "observed_y": 4.0,
+        "prediction_before": 0.4,
+        "phi_after": 0.9200000000000002
+      }
+    ],
+    "query_x": 3,
+    "query_prediction": 2.7600000000000007,
+    "reset_phi": 0.0,
+    "query_target_not_used_in_updates": true
+  },
+  "retention": {
+    "after_a": {
+      "w": 1.0,
+      "a_loss": 0.0
+    },
+    "after_b": {
+      "w": -1.0,
+      "a_loss": 2.0,
+      "b_loss": 0.0
+    },
+    "equal_replay_optimum": {
+      "w": 0.0,
+      "a_loss": 0.5,
+      "b_loss": 0.5
+    },
+    "unit_penalty_optimum": 0.0
+  },
+  "cache": {
+    "stale_output": 1.7615941559557646,
+    "recomputed_output": 1.964027580075817,
+    "difference": 0.20243342412005227
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "seed": 20261102,
+  "python_version": "3.12.14",
+  "numpy_version": "2.3.5",
+  "dtype": "float64 except explicit floating-point update illustration",
+  "tiled_matmul_max_error": 4.440892098500626e-16,
+  "tensor_parallel_max_error": 8.881784197001252e-16,
+  "causal_online_cases": 12,
+  "causal_online_max_error": 2.7755575615628914e-16,
+  "speculative_two_token_max_error": 2.7755575615628914e-17,
+  "speculative_two_token_distribution": [
+    [
+      0.1,
+      0.25,
+      0.15000000000000005
+    ],
+    [
+      0.075,
+      0.141,
+      0.08400000000000002
+    ],
+    [
+      0.06000000000000002,
+      0.08800000000000001,
+      0.052000000000000005
+    ]
+  ],
+  "cache_rollback_max_error": 2.220446049250313e-16,
+  "stale_cache_control_max_error": 0.15289221670188252,
+  "fp16_after_ten_updates": 1.0,
+  "fp32_master_after_ten_updates": 0.998999834060669,
+  "fp16_from_master": 0.9990234375,
+  "scope": "CPU algebra and cache-state checks; no GPU throughput claim"
+}

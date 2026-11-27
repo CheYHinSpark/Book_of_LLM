@@ -1,0 +1,30 @@
+# Temporary scripts, extracted bundles and PDF renderings.
+/tmp/
+
+# Keep one current PDF preview; other build/release artifacts stay local.
+/output/*
+!/output/pdf/
+/output/pdf/*
+!/output/pdf/book.pdf
+/*.pdf
+
+# Generated experiment weights and checkpoints. Keep result JSON in Git:
+# the book reads those files directly when compiling.
+/experiments/*.npz
+
+# Python caches and local environments.
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Operating-system and editor temporary files.
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~

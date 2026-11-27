@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="342" viewBox="0 0 760 342"><defs><marker id="02468a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#02468a"/></marker><marker id="697580" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#697580"/></marker><marker id="9c5719" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#9c5719"/></marker><marker id="28654f" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#28654f"/></marker><marker id="a64440" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#a64440"/></marker></defs><g font-family="Source Han Serif SC, SimSun, serif"><text x="380" y="25.0" font-size="21" fill="#202b33" text-anchor="middle" dominant-baseline="middle">缓存由「序列位置 × 循环轮次」共同索引</text>
+<text x="65" y="90.0" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">第 1 轮</text>
+<rect x="126" y="67" width="115" height="46" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="183.5" y="90.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">K1,1  V1,1</text>
+<rect x="259" y="67" width="115" height="46" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="316.5" y="90.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">K1,2  V1,2</text>
+<rect x="392" y="67" width="115" height="46" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="449.5" y="90.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">K1,3  V1,3</text>
+<rect x="525" y="67" width="115" height="46" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="582.5" y="90.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">K1,4  V1,4</text>
+<rect x="658" y="67" width="84" height="46" rx="5" fill="#fff3e5" stroke="#02468a" stroke-width="1.2"/>
+<text x="700.0" y="90.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">新位置</text>
+<polyline points="640,90 658,90" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<text x="65" y="160.0" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">第 2 轮</text>
+<rect x="126" y="137" width="115" height="46" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="183.5" y="160.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">K2,1  V2,1</text>
+<rect x="259" y="137" width="115" height="46" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="316.5" y="160.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">K2,2  V2,2</text>
+<rect x="392" y="137" width="115" height="46" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="449.5" y="160.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">K2,3  V2,3</text>
+<rect x="525" y="137" width="115" height="46" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="582.5" y="160.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">K2,4  V2,4</text>
+<rect x="658" y="137" width="84" height="46" rx="5" fill="#fff3e5" stroke="#02468a" stroke-width="1.2"/>
+<text x="700.0" y="160.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">新位置</text>
+<polyline points="640,160 658,160" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<text x="65" y="230.0" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">第 3 轮</text>
+<rect x="126" y="207" width="115" height="46" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="183.5" y="230.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">K3,1  V3,1</text>
+<rect x="259" y="207" width="115" height="46" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="316.5" y="230.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">K3,2  V3,2</text>
+<rect x="392" y="207" width="115" height="46" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="449.5" y="230.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">K3,3  V3,3</text>
+<rect x="525" y="207" width="115" height="46" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="582.5" y="230.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">K3,4  V3,4</text>
+<rect x="658" y="207" width="84" height="46" rx="5" fill="#fff3e5" stroke="#02468a" stroke-width="1.2"/>
+<text x="700.0" y="230.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">新位置</text>
+<polyline points="640,230 658,230" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<text x="390" y="298.0" font-size="19" fill="#9c5719" text-anchor="middle" dominant-baseline="middle">权重相同 ≠ 不同轮次的 K、V 相同</text></g></svg>

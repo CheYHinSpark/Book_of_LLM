@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="257" viewBox="0 0 760 257"><defs><marker id="02468a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#02468a"/></marker><marker id="697580" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#697580"/></marker><marker id="9c5719" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#9c5719"/></marker><marker id="28654f" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#28654f"/></marker><marker id="a64440" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#a64440"/></marker></defs><g font-family="Source Han Serif SC, SimSun, serif"><text x="292" y="12.0" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">被读取位置的输入</text>
+<text x="76" y="118.0" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">发起查询</text>
+<text x="76" y="142.0" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">的位置</text>
+<text x="234.0" y="32.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">BOS</text>
+<text x="292.0" y="32.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">我</text>
+<text x="350.0" y="32.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">爱</text>
+<text x="155" y="72.0" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">BOS</text>
+<rect x="205" y="43" width="58" height="58" rx="0" fill="#f3f7fb" stroke="#c6d1db" stroke-width="1.2"/>
+<circle cx="234.0" cy="72.0" r="6" fill="#02468a" stroke="#02468a" stroke-width="1.6"/>
+<rect x="263" y="43" width="58" height="58" rx="0" fill="#f2f4f6" stroke="#c6d1db" stroke-width="1.2"/>
+<polyline points="285,65 299,79" fill="none" stroke="#697580" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="299,65 285,79" fill="none" stroke="#697580" stroke-width="1.8" stroke-linejoin="round"/>
+<rect x="321" y="43" width="58" height="58" rx="0" fill="#f2f4f6" stroke="#c6d1db" stroke-width="1.2"/>
+<polyline points="343,65 357,79" fill="none" stroke="#697580" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="357,65 343,79" fill="none" stroke="#697580" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="155" y="130.0" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">我</text>
+<rect x="205" y="101" width="58" height="58" rx="0" fill="#f3f7fb" stroke="#c6d1db" stroke-width="1.2"/>
+<circle cx="234.0" cy="130.0" r="6" fill="#02468a" stroke="#02468a" stroke-width="1.6"/>
+<rect x="263" y="101" width="58" height="58" rx="0" fill="#f3f7fb" stroke="#c6d1db" stroke-width="1.2"/>
+<circle cx="292.0" cy="130.0" r="6" fill="#02468a" stroke="#02468a" stroke-width="1.6"/>
+<rect x="321" y="101" width="58" height="58" rx="0" fill="#f2f4f6" stroke="#c6d1db" stroke-width="1.2"/>
+<polyline points="343,123 357,137" fill="none" stroke="#697580" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="357,123 343,137" fill="none" stroke="#697580" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="155" y="188.0" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">爱</text>
+<rect x="205" y="159" width="58" height="58" rx="0" fill="#f3f7fb" stroke="#c6d1db" stroke-width="1.2"/>
+<circle cx="234.0" cy="188.0" r="6" fill="#02468a" stroke="#02468a" stroke-width="1.6"/>
+<rect x="263" y="159" width="58" height="58" rx="0" fill="#f3f7fb" stroke="#c6d1db" stroke-width="1.2"/>
+<circle cx="292.0" cy="188.0" r="6" fill="#02468a" stroke="#02468a" stroke-width="1.6"/>
+<rect x="321" y="159" width="58" height="58" rx="0" fill="#f3f7fb" stroke="#c6d1db" stroke-width="1.2"/>
+<circle cx="350.0" cy="188.0" r="6" fill="#02468a" stroke="#02468a" stroke-width="1.6"/>
+<rect x="205" y="101" width="174" height="58" rx="0" fill="none" stroke="#9c5719" stroke-width="1.2"/>
+<polyline points="438,130 383,130" fill="none" stroke="#9c5719" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#9c5719)"/>
+<text x="595" y="107.5" font-size="17" fill="#9c5719" text-anchor="middle" dominant-baseline="middle">输入“我”的这一行预测“爱”</text>
+<text x="595" y="130.5" font-size="17" fill="#9c5719" text-anchor="middle" dominant-baseline="middle">能读 BOS、我，不能读下一列“爱”</text>
+<text x="292" y="234.0" font-size="16" fill="#697580" text-anchor="middle" dominant-baseline="middle">蓝点：允许读取    灰叉：屏蔽未来</text></g></svg>

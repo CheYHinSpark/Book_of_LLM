@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<style xmlns="http://purl.org/net/xbiblio/csl" class="in-text" version="1.0" default-locale="en">
+  <info>
+    <title>Book of LLM Numeric References</title>
+    <id>https://example.com/book-of-llm-reference</id>
+    <category citation-format="numeric"/>
+    <updated>2026-10-23T00:00:00+00:00</updated>
+  </info>
+  <macro name="author">
+    <names variable="author">
+      <name form="long" and="text" delimiter=", " et-al-min="4" et-al-use-first="3"/>
+    </names>
+  </macro>
+  <macro name="container">
+    <group delimiter=", ">
+      <text variable="container-title" font-style="italic"/>
+      <text variable="volume" prefix="vol. "/>
+      <text variable="issue" prefix="no. "/>
+      <text variable="page" prefix="pp. "/>
+    </group>
+  </macro>
+  <citation collapse="citation-number">
+    <sort><key variable="citation-number"/></sort>
+    <layout prefix="[" suffix="]" delimiter=", "><text variable="citation-number"/></layout>
+  </citation>
+  <bibliography second-field-align="flush" entry-spacing="0" line-spacing="1">
+    <layout suffix=".">
+      <text variable="citation-number" prefix="[" suffix="]"/>
+      <group delimiter=". ">
+        <text macro="author"/>
+        <text variable="title"/>
+        <text macro="container"/>
+        <date variable="issued"><date-part name="year"/></date>
+        <text variable="URL" prefix="URL: "/>
+      </group>
+    </layout>
+  </bibliography>
+</style>

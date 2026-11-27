@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="282" viewBox="0 0 760 282"><defs><marker id="02468a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#02468a"/></marker><marker id="697580" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#697580"/></marker><marker id="9c5719" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#9c5719"/></marker><marker id="28654f" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#28654f"/></marker><marker id="a64440" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#a64440"/></marker></defs><g font-family="Source Han Serif SC, SimSun, serif"><text x="380" y="24.0" font-size="21" fill="#202b33" text-anchor="middle" dominant-baseline="middle">只搬运交付物，在干净环境中独立验收</text>
+<rect x="15" y="85" width="190" height="90" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="110.0" y="118.0" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">工作环境</text>
+<text x="110.0" y="142.0" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">代码、测试、临时状态</text>
+<rect x="285" y="100" width="190" height="60" rx="5" fill="#fff3e5" stroke="#9c5719" stroke-width="1.2"/>
+<text x="380.0" y="118.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">候选补丁</text>
+<text x="380.0" y="141.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">只含允许交付的修改</text>
+<rect x="555" y="85" width="190" height="90" rx="5" fill="#eef7f2" stroke="#28654f" stroke-width="1.2"/>
+<text x="650.0" y="118.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">干净的初始环境</text>
+<text x="650.0" y="141.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">应用补丁与独立测试</text>
+<polyline points="205,130 285,130" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<polyline points="475,130 555,130" fill="none" stroke="#9c5719" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#9c5719)"/>
+<text x="380" y="204.0" font-size="18" fill="#697580" text-anchor="middle" dominant-baseline="middle">工作环境中的依赖修改和测试输出不会随补丁自动迁移</text>
+<text x="380" y="244.0" font-size="18" fill="#697580" text-anchor="middle" dominant-baseline="middle">重新验收限制可钻的空子；测试覆盖仍需另行检查</text></g></svg>

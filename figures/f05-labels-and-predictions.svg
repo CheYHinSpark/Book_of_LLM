@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="307" viewBox="0 0 760 307"><defs><marker id="02468a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#02468a"/></marker><marker id="697580" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#697580"/></marker><marker id="9c5719" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#9c5719"/></marker><marker id="28654f" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#28654f"/></marker><marker id="a64440" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#a64440"/></marker></defs><g font-family="Source Han Serif SC, SimSun, serif"><text x="53" y="34.0" font-size="18" fill="#02468a" text-anchor="middle" dominant-baseline="middle">输入</text>
+<text x="53" y="154.0" font-size="18" fill="#02468a" text-anchor="middle" dominant-baseline="middle">预测</text>
+<text x="53" y="270.0" font-size="18" fill="#9c5719" text-anchor="middle" dominant-baseline="middle">标签</text>
+<rect x="159" y="13" width="92" height="39" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="205.0" y="32.5" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">BOS</text>
+<polyline points="205,52 205,79" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<text x="205" y="155.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">词表分布 p1</text>
+<polyline points="205,122 205,137" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<rect x="159" y="198" width="92" height="35" rx="5" fill="#fff3e5" stroke="#9c5719" stroke-width="1.2"/>
+<text x="205.0" y="215.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">损失 1</text>
+<polyline points="205,170 205,198" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<rect x="159" y="251" width="92" height="37" rx="5" fill="#fff3e5" stroke="#9c5719" stroke-width="1.2"/>
+<text x="205.0" y="269.5" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">我</text>
+<polyline points="205,251 205,233" fill="none" stroke="#9c5719" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#9c5719)"/>
+<rect x="309" y="13" width="92" height="39" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="355.0" y="32.5" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">我</text>
+<polyline points="355,52 355,79" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<text x="355" y="155.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">词表分布 p2</text>
+<polyline points="355,122 355,137" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<rect x="309" y="198" width="92" height="35" rx="5" fill="#fff3e5" stroke="#9c5719" stroke-width="1.2"/>
+<text x="355.0" y="215.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">损失 2</text>
+<polyline points="355,170 355,198" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<rect x="309" y="251" width="92" height="37" rx="5" fill="#fff3e5" stroke="#9c5719" stroke-width="1.2"/>
+<text x="355.0" y="269.5" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">爱</text>
+<polyline points="355,251 355,233" fill="none" stroke="#9c5719" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#9c5719)"/>
+<rect x="459" y="13" width="92" height="39" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="505.0" y="32.5" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">爱</text>
+<polyline points="505,52 505,79" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<text x="505" y="155.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">词表分布 p3</text>
+<polyline points="505,122 505,137" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<rect x="459" y="198" width="92" height="35" rx="5" fill="#fff3e5" stroke="#9c5719" stroke-width="1.2"/>
+<text x="505.0" y="215.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">损失 3</text>
+<polyline points="505,170 505,198" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<rect x="459" y="251" width="92" height="37" rx="5" fill="#fff3e5" stroke="#9c5719" stroke-width="1.2"/>
+<text x="505.0" y="269.5" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">猫</text>
+<polyline points="505,251 505,233" fill="none" stroke="#9c5719" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#9c5719)"/>
+<rect x="609" y="13" width="92" height="39" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="655.0" y="32.5" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">猫</text>
+<polyline points="655,52 655,79" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<text x="655" y="155.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">词表分布 p4</text>
+<polyline points="655,122 655,137" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<rect x="609" y="198" width="92" height="35" rx="5" fill="#fff3e5" stroke="#9c5719" stroke-width="1.2"/>
+<text x="655.0" y="215.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">损失 4</text>
+<polyline points="655,170 655,198" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<rect x="609" y="251" width="92" height="37" rx="5" fill="#fff3e5" stroke="#9c5719" stroke-width="1.2"/>
+<text x="655.0" y="269.5" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">EOS</text>
+<polyline points="655,251 655,233" fill="none" stroke="#9c5719" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#9c5719)"/>
+<rect x="137" y="79" width="585" height="43" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="429.5" y="100.5" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">同一 Decoder：各位置遵守因果注意力</text></g></svg>

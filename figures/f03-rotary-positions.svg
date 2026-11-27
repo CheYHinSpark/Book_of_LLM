@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="267" viewBox="0 0 760 267"><defs><marker id="02468a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#02468a"/></marker><marker id="697580" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#697580"/></marker><marker id="9c5719" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#9c5719"/></marker><marker id="28654f" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#28654f"/></marker><marker id="a64440" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#a64440"/></marker></defs><g font-family="Source Han Serif SC, SimSun, serif"><circle cx="125" cy="115" r="63" fill="white" stroke="#cbd3db" stroke-width="1.6"/>
+<polyline points="45,115 205,115" fill="none" stroke="#cbd3db" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="125,193 125,37" fill="none" stroke="#cbd3db" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="125,115 188,115" fill="none" stroke="#02468a" stroke-width="4" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<polyline points="125,115 188.0,115.0" fill="none" stroke="#9c5719" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#9c5719)"/>
+<text x="125" y="19.0" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">同一位置</text>
+<text x="125" y="215.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">夹角 0，点积 1</text>
+<circle cx="380" cy="115" r="63" fill="white" stroke="#cbd3db" stroke-width="1.6"/>
+<polyline points="300,115 460,115" fill="none" stroke="#cbd3db" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="380,193 380,37" fill="none" stroke="#cbd3db" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="380,115 443,115" fill="none" stroke="#02468a" stroke-width="4" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<polyline points="380,115 380.0,52.0" fill="none" stroke="#9c5719" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#9c5719)"/>
+<text x="380" y="19.0" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">相隔一个位置</text>
+<text x="380" y="215.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">夹角 π/2，点积 0</text>
+<circle cx="635" cy="115" r="63" fill="white" stroke="#cbd3db" stroke-width="1.6"/>
+<polyline points="555,115 715,115" fill="none" stroke="#cbd3db" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="635,193 635,37" fill="none" stroke="#cbd3db" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="635,115 698,115" fill="none" stroke="#02468a" stroke-width="4" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<polyline points="635,115 572.0,114.99999999999999" fill="none" stroke="#9c5719" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#9c5719)"/>
+<text x="635" y="19.0" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">相隔两个位置</text>
+<text x="635" y="215.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">夹角 π，点积 -1</text>
+<text x="380" y="247.0" font-size="17" fill="#697580" text-anchor="middle" dominant-baseline="middle">蓝色：固定查询 q    橙色：按位置旋转后的键 k</text></g></svg>

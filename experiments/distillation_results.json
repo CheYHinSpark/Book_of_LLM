@@ -1,0 +1,54 @@
+{
+  "python": "3.13.2",
+  "numpy": "2.3.2",
+  "scope": "exact finite mechanisms; no language model",
+  "gradient": {
+    "gradient_error": 1.4914045692870914e-11,
+    "temperature_gradient_error": 1.6998236151977153e-11,
+    "fitted_distribution": [
+      0.6999999127597358,
+      0.19999980756691121,
+      0.10000027967335295
+    ]
+  },
+  "prefix": {
+    "semi_gradient": [
+      -0.09999999999999998,
+      -0.3,
+      0.24000000000000005
+    ],
+    "full_gradient": [
+      -0.16746768856001049,
+      -0.3,
+      0.24000000000000005
+    ],
+    "frozen_gradient_error": 2.87557477829381e-12,
+    "full_gradient_error": 2.4755197891579428e-12
+  },
+  "restricted_candidates": [
+    {
+      "forward": 0.6787199656977692,
+      "reverse": 2.415157869986487
+    },
+    {
+      "forward": 1.953284017170462,
+      "reverse": 0.6598134716461295
+    }
+  ],
+  "recursion": {
+    "samples_per_generation": 20,
+    "initial_rare_probability": 0.05,
+    "first_generation_loss_probability": 0.3584859224085419,
+    "generation20_loss_probability": 0.8942595188200851,
+    "generation20_mean": 0.05000000000000001,
+    "anchored_minimum_probability": 0.025,
+    "anchored_generation20_mean": 0.04999999999999965
+  },
+  "filter": {
+    "prior_correct": 0.6,
+    "true_accept": 0.9,
+    "false_accept": 0.1,
+    "acceptance": 0.5800000000000001,
+    "precision": 0.9310344827586207
+  }
+}

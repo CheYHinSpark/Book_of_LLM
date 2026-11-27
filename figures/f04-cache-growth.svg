@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="209" viewBox="0 0 760 209"><defs><marker id="02468a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#02468a"/></marker><marker id="697580" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#697580"/></marker><marker id="9c5719" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#9c5719"/></marker><marker id="28654f" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#28654f"/></marker><marker id="a64440" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#a64440"/></marker></defs><g font-family="Source Han Serif SC, SimSun, serif"><rect x="15" y="25" width="175" height="48" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="102.5" y="37.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">Prefill 输入</text>
+<text x="102.5" y="60.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">我、爱</text>
+<polyline points="190,49 245,49" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<rect x="245" y="15" width="260" height="58" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="375.0" y="32.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">本层缓存：KV(我)、KV(爱)</text>
+<text x="375.0" y="55.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">只有已处理的两个位置</text>
+<rect x="570" y="25" width="175" height="48" rx="5" fill="#eef7f2" stroke="#28654f" stroke-width="1.2"/>
+<text x="657.5" y="37.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">末位置 logits</text>
+<text x="657.5" y="60.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">选出“猫”</text>
+<polyline points="505,49 570,49" fill="none" stroke="#28654f" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#28654f)"/>
+<polyline points="657,73 657,99 102,99 102,127" fill="none" stroke="#28654f" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#28654f)"/>
+<text x="380" y="88.0" font-size="17" fill="#28654f" text-anchor="middle" dominant-baseline="middle">“猫”被选出以后，下一次才送进模型</text>
+<rect x="15" y="127" width="175" height="60" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="102.5" y="145.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">Decode 输入“猫”</text>
+<text x="102.5" y="168.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">计算 q猫、k猫、v猫</text>
+<rect x="245" y="120" width="260" height="74" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="375.0" y="134.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">保留旧 KV，追加新 KV</text>
+<text x="375.0" y="157.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">KV(我)、KV(爱)、KV(猫)</text>
+<text x="375.0" y="180.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">Q 不作为历史缓存</text>
+<polyline points="190,157 245,157" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<rect x="570" y="125" width="175" height="64" rx="5" fill="#eef7f2" stroke="#28654f" stroke-width="1.2"/>
+<text x="657.5" y="145.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">q猫 读取全部 KV</text>
+<text x="657.5" y="168.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">预测下一项</text>
+<polyline points="505,157 570,157" fill="none" stroke="#28654f" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#28654f)"/></g></svg>

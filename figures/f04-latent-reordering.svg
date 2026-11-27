@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="318" viewBox="0 0 760 318"><defs><marker id="02468a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#02468a"/></marker><marker id="697580" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#697580"/></marker><marker id="9c5719" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#9c5719"/></marker><marker id="28654f" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#28654f"/></marker><marker id="a64440" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#a64440"/></marker></defs><g font-family="Source Han Serif SC, SimSun, serif"><rect x="3" y="2" width="754" height="116" rx="5" fill="white" stroke="#cbd3db" stroke-width="1.2"/>
+<rect x="3" y="126" width="754" height="116" rx="5" fill="white" stroke="#cbd3db" stroke-width="1.2"/>
+<text x="73" y="30.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">键：先展开</text>
+<rect x="155" y="8" width="105" height="44" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="207.5" y="30.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">潜在 c</text>
+<rect x="275" y="8" width="105" height="44" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="327.5" y="30.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">键上投影</text>
+<polyline points="260,30 275,30" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<rect x="395" y="8" width="105" height="44" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="447.5" y="30.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">键 k</text>
+<polyline points="380,30 395,30" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<rect x="515" y="8" width="105" height="44" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="567.5" y="30.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">与 q 点积</text>
+<polyline points="500,30 515,30" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<rect x="635" y="8" width="105" height="44" rx="5" fill="#eef7f2" stroke="#28654f" stroke-width="1.2"/>
+<text x="687.5" y="30.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">分数 s</text>
+<polyline points="620,30 635,30" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<text x="73" y="86.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">键：改写后</text>
+<rect x="155" y="64" width="105" height="44" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="207.5" y="86.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">查询 q</text>
+<rect x="275" y="64" width="105" height="44" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="327.5" y="86.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">变换查询</text>
+<polyline points="260,86 275,86" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<rect x="395" y="64" width="105" height="44" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="447.5" y="86.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">变换后 q</text>
+<polyline points="380,86 395,86" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<rect x="515" y="64" width="105" height="44" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="567.5" y="86.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">与 c 点积</text>
+<polyline points="500,86 515,86" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<rect x="635" y="64" width="105" height="44" rx="5" fill="#eef7f2" stroke="#28654f" stroke-width="1.2"/>
+<text x="687.5" y="86.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">同一 s</text>
+<polyline points="620,86 635,86" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<text x="73" y="154.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">值：先展开</text>
+<rect x="155" y="132" width="105" height="44" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="207.5" y="154.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">各位置 c</text>
+<rect x="275" y="132" width="105" height="44" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="327.5" y="154.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">值上投影</text>
+<polyline points="260,154 275,154" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<rect x="395" y="132" width="105" height="44" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="447.5" y="154.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">各位置 v</text>
+<polyline points="380,154 395,154" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<rect x="515" y="132" width="105" height="44" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="567.5" y="154.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">按 a 加权</text>
+<polyline points="500,154 515,154" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<rect x="635" y="132" width="105" height="44" rx="5" fill="#eef7f2" stroke="#28654f" stroke-width="1.2"/>
+<text x="687.5" y="154.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">输出 o</text>
+<polyline points="620,154 635,154" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<text x="73" y="210.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">值：改写后</text>
+<rect x="155" y="188" width="105" height="44" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="207.5" y="210.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">各位置 c</text>
+<rect x="275" y="188" width="105" height="44" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="327.5" y="210.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">按 a 加权</text>
+<polyline points="260,210 275,210" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<rect x="395" y="188" width="105" height="44" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="447.5" y="210.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">汇聚后的 c</text>
+<polyline points="380,210 395,210" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<rect x="515" y="188" width="105" height="44" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="567.5" y="210.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">值上投影</text>
+<polyline points="500,210 515,210" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<rect x="635" y="188" width="105" height="44" rx="5" fill="#eef7f2" stroke="#28654f" stroke-width="1.2"/>
+<text x="687.5" y="210.0" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">同一 o</text>
+<polyline points="620,210 635,210" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<text x="380" y="266.0" font-size="16" fill="#9c5719" text-anchor="middle" dominant-baseline="middle">改写后：变换查询每次只算一次；与旧 c 的点积逐位置计算</text>
+<text x="380" y="291.0" font-size="16" fill="#9c5719" text-anchor="middle" dominant-baseline="middle">值侧：逐位置加权累积 c；汇聚后的上投影每次只算一次</text></g></svg>

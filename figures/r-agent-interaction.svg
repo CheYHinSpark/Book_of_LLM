@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="312" viewBox="0 0 760 312"><defs><marker id="02468a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#02468a"/></marker><marker id="697580" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#697580"/></marker><marker id="9c5719" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#9c5719"/></marker><marker id="28654f" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#28654f"/></marker><marker id="a64440" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#a64440"/></marker></defs><g font-family="Source Han Serif SC, SimSun, serif"><text x="380" y="24.0" font-size="21" fill="#202b33" text-anchor="middle" dominant-baseline="middle">一次任务由多次模型决策和环境反馈组成</text>
+<rect x="15" y="85" width="190" height="78" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="110.0" y="112.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">模型</text>
+<text x="110.0" y="135.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">从可见上下文选择行动</text>
+<rect x="285" y="85" width="190" height="78" rx="5" fill="#fff3e5" stroke="#9c5719" stroke-width="1.2"/>
+<text x="380.0" y="112.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">执行框架</text>
+<text x="380.0" y="135.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">校验、派发与记录</text>
+<rect x="555" y="85" width="190" height="78" rx="5" fill="#eef7f2" stroke="#28654f" stroke-width="1.2"/>
+<text x="650.0" y="112.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">环境</text>
+<text x="650.0" y="135.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">文件、进程或远端状态</text>
+<polyline points="205,110 285,110" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<text x="245" y="84.0" font-size="17" fill="#02468a" text-anchor="middle" dominant-baseline="middle">调用</text>
+<polyline points="475,110 555,110" fill="none" stroke="#9c5719" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#9c5719)"/>
+<text x="515" y="84.0" font-size="17" fill="#9c5719" text-anchor="middle" dominant-baseline="middle">执行</text>
+<polyline points="555,145 475,145" fill="none" stroke="#28654f" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#28654f)"/>
+<polyline points="285,145 205,145" fill="none" stroke="#28654f" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#28654f)"/>
+<text x="515" y="180.0" font-size="17" fill="#28654f" text-anchor="middle" dominant-baseline="middle">返回结果与状态</text>
+<text x="245" y="180.0" font-size="17" fill="#28654f" text-anchor="middle" dominant-baseline="middle">构造下一轮上下文</text>
+<rect x="190" y="223" width="380" height="48" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="380.0" y="247.0" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">任务验收读取最终状态与交付物</text>
+<polyline points="650,163 650,247 570,247" fill="none" stroke="#697580" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#697580)"/>
+<text x="380" y="295.0" font-size="17" fill="#697580" text-anchor="middle" dominant-baseline="middle">模型声称完成、工具返回成功和任务验收通过分别记录</text></g></svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="302" viewBox="0 0 760 302"><defs><marker id="02468a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#02468a"/></marker><marker id="697580" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#697580"/></marker><marker id="9c5719" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#9c5719"/></marker><marker id="28654f" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#28654f"/></marker><marker id="a64440" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#a64440"/></marker></defs><g font-family="Source Han Serif SC, SimSun, serif"><rect x="13" y="90" width="150" height="95" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="88.0" y="113.5" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">原位置顺序</text>
+<text x="88.0" y="137.5" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">x1 x2 x3</text>
+<text x="88.0" y="161.5" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">x4 x5 x6</text>
+<rect x="220" y="106" width="115" height="62" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="277.5" y="125.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">按专家分派</text>
+<text x="277.5" y="148.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">保留原索引</text>
+<polyline points="163,137 220,137" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<rect x="395" y="10" width="180" height="60" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="485.0" y="28.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">专家 1：五行</text>
+<text x="485.0" y="51.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">x1 x2 x3 x4 x5</text>
+<polyline points="335,137 365,137 365,40 395,40" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<polyline points="575,40 604,40 604,137 630,137" fill="none" stroke="#28654f" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#28654f)"/>
+<rect x="395" y="107" width="180" height="60" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="485.0" y="125.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">专家 2：一行</text>
+<text x="485.0" y="148.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">x6</text>
+<polyline points="335,137 365,137 365,137 395,137" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<polyline points="575,137 604,137 604,137 630,137" fill="none" stroke="#28654f" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#28654f)"/>
+<rect x="395" y="204" width="180" height="60" rx="5" fill="#f2f4f6" stroke="#697580" stroke-width="1.2"/>
+<text x="485.0" y="222.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">专家 3：零行</text>
+<text x="485.0" y="245.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">本批不执行</text>
+<rect x="630" y="90" width="117" height="95" rx="5" fill="#eef7f2" stroke="#28654f" stroke-width="1.2"/>
+<text x="688.5" y="115.5" font-size="16" fill="#202b33" text-anchor="middle" dominant-baseline="middle">按原索引返回</text>
+<text x="688.5" y="137.5" font-size="16" fill="#202b33" text-anchor="middle" dominant-baseline="middle">乘门值</text>
+<text x="688.5" y="159.5" font-size="16" fill="#202b33" text-anchor="middle" dominant-baseline="middle">恢复位置顺序</text>
+<text x="380" y="282.0" font-size="17" fill="#697580" text-anchor="middle" dominant-baseline="middle">本例 top-1；top-2 时，一个输入会出现在两组中</text></g></svg>

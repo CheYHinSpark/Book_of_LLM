@@ -1,0 +1,22 @@
+{
+  "python": "3.13.2",
+  "numpy": "2.3.2",
+  "dtype": "float64",
+  "scope": "Finite known operations; no LM training or replication of V-scale experiments",
+  "value_path_gradients": [
+    2.6,
+    0.30000000000000004,
+    0.1
+  ],
+  "rms_jacobian_error": 7.126410572766417e-11,
+  "rms_inverse_scale_error": 2.0816681711721685e-17,
+  "vscale_jacobian_error": 8.439637877444284e-13,
+  "vscale_r": 0.05000000000000001,
+  "vscale_tangential_eigenvalue": 0.04761904761904762,
+  "vscale_radial_eigenvalue": 0.13832199546485263,
+  "backward_only_primal_error": 0.0,
+  "backward_only_custom_gradient": [
+    0.02947845804988663,
+    -0.08390022675736963
+  ]
+}

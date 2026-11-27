@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="632" viewBox="0 0 760 632"><defs><marker id="02468a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#02468a"/></marker><marker id="697580" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#697580"/></marker><marker id="9c5719" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#9c5719"/></marker><marker id="28654f" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#28654f"/></marker><marker id="a64440" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#a64440"/></marker></defs><g font-family="Source Han Serif SC, SimSun, serif"><text x="380" y="16.0" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">token 编号</text>
+<rect x="250" y="40" width="260" height="43" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="380.0" y="61.5" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">Embedding</text>
+<polyline points="380,28 380,40" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<rect x="155" y="96" width="470" height="379" rx="5" fill="none" stroke="#697580" stroke-width="1.2" stroke-dasharray="6 5"/>
+<text x="680" y="271.0" font-size="18" fill="#697580" text-anchor="middle" dominant-baseline="middle">重复</text>
+<text x="680" y="295.0" font-size="18" fill="#697580" text-anchor="middle" dominant-baseline="middle">L 层</text>
+<rect x="260" y="120" width="240" height="39" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="380.0" y="139.5" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">RMSNorm 1</text>
+<rect x="250" y="185" width="260" height="57" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="380.0" y="201.5" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">因果注意力</text>
+<text x="380.0" y="225.5" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">Q、K 应用 RoPE</text>
+<polyline points="380,83 380,120" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<polyline points="380,159 380,185" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<circle cx="380" cy="270" r="17" fill="#eef7f2" stroke="#28654f" stroke-width="1.6"/>
+<text x="380" y="270.0" font-size="25" fill="#28654f" text-anchor="middle" dominant-baseline="middle">+</text>
+<polyline points="380,242 380,253" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<polyline points="380,105 200,105 200,270 363,270" fill="none" stroke="#28654f" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#28654f)"/>
+<text x="215" y="181.0" font-size="18" fill="#28654f" text-anchor="middle" dominant-baseline="middle">X</text>
+<rect x="260" y="305" width="240" height="39" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="380.0" y="324.5" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">RMSNorm 2</text>
+<rect x="260" y="370" width="240" height="40" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="380.0" y="390.0" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">SwiGLU</text>
+<polyline points="380,287 380,305" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<polyline points="380,344 380,370" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<circle cx="380" cy="444" r="17" fill="#eef7f2" stroke="#28654f" stroke-width="1.6"/>
+<text x="380" y="444.0" font-size="25" fill="#28654f" text-anchor="middle" dominant-baseline="middle">+</text>
+<polyline points="380,410 380,427" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<polyline points="380,295 580,295 580,444 397,444" fill="none" stroke="#28654f" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#28654f)"/>
+<text x="565" y="355.0" font-size="18" fill="#28654f" text-anchor="middle" dominant-baseline="middle">U</text>
+<rect x="250" y="497" width="260" height="40" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="380.0" y="517.0" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">最终 RMSNorm</text>
+<rect x="230" y="565" width="300" height="43" rx="5" fill="#eef7f2" stroke="#28654f" stroke-width="1.2"/>
+<text x="380.0" y="586.5" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">输出头 → logits → softmax</text>
+<polyline points="380,461 380,497" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<polyline points="380,537 380,565" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/></g></svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="367" viewBox="0 0 760 367"><defs><marker id="02468a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#02468a"/></marker><marker id="697580" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#697580"/></marker><marker id="9c5719" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#9c5719"/></marker><marker id="28654f" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#28654f"/></marker><marker id="a64440" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#a64440"/></marker></defs><g font-family="Source Han Serif SC, SimSun, serif"><text x="380" y="20.0" font-size="21" fill="#202b33" text-anchor="middle" dominant-baseline="middle">沿计算过程建立基础，沿技术演进追踪前沿</text>
+<rect x="10" y="57" width="155" height="62" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="87.5" y="76.0" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">概率与表示</text>
+<text x="87.5" y="100.0" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">Transformer</text>
+<rect x="205" y="57" width="155" height="62" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="282.5" y="76.0" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">语料与优化</text>
+<text x="282.5" y="100.0" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">MoE 与训练系统</text>
+<rect x="400" y="57" width="155" height="62" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="477.5" y="76.0" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">后训练</text>
+<text x="477.5" y="100.0" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">生成与服务</text>
+<rect x="595" y="57" width="155" height="62" rx="5" fill="#f3f7fb" stroke="#02468a" stroke-width="1.2"/>
+<text x="672.5" y="76.0" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">评测</text>
+<text x="672.5" y="100.0" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">复现与判断</text>
+<polyline points="165,88 205,88" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<polyline points="360,88 400,88" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<polyline points="555,88 595,88" fill="none" stroke="#02468a" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#02468a)"/>
+<rect x="10" y="164" width="155" height="43" rx="5" fill="#fff3e5" stroke="#02468a" stroke-width="1.2"/>
+<text x="87.5" y="185.5" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">表示与架构</text>
+<rect x="205" y="164" width="545" height="43" rx="5" fill="#eef7f2" stroke="#02468a" stroke-width="1.2"/>
+<text x="477.5" y="185.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">多模态 · SSM · 循环 · 扩散</text>
+<polyline points="165,185 205,185" fill="none" stroke="#9c5719" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#9c5719)"/>
+<rect x="10" y="222" width="155" height="43" rx="5" fill="#fff3e5" stroke="#02468a" stroke-width="1.2"/>
+<text x="87.5" y="243.5" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">推理与交互</text>
+<rect x="205" y="222" width="545" height="43" rx="5" fill="#eef7f2" stroke="#02468a" stroke-width="1.2"/>
+<text x="477.5" y="243.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">推理时计算 · 推理 RL · 检索记忆 · Agent</text>
+<polyline points="165,243 205,243" fill="none" stroke="#9c5719" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#9c5719)"/>
+<rect x="10" y="280" width="155" height="43" rx="5" fill="#fff3e5" stroke="#02468a" stroke-width="1.2"/>
+<text x="87.5" y="301.5" font-size="18" fill="#202b33" text-anchor="middle" dominant-baseline="middle">学习与检验</text>
+<rect x="205" y="280" width="545" height="43" rx="5" fill="#eef7f2" stroke="#02468a" stroke-width="1.2"/>
+<text x="477.5" y="301.5" font-size="17" fill="#202b33" text-anchor="middle" dominant-baseline="middle">合成蒸馏 · ICL 与适应 · 机制解释 · 可靠性</text>
+<polyline points="165,301 205,301" fill="none" stroke="#9c5719" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#9c5719)"/>
+<text x="380" y="344.0" font-size="16" fill="#697580" text-anchor="middle" dominant-baseline="middle">沿着相同的问题，在基础机制与前沿方法之间往返</text></g></svg>
